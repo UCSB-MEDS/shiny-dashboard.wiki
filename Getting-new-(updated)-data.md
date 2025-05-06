@@ -20,4 +20,6 @@ Updates to the Bren Student Data Explorer have historically (2022 - 2024) occurr
 
 - [Miya Scheble](mailto:miya@bren.ucsb.edu)
 
-# TO BE CONTINUED
+# Where to store data
+
+It's easiest to ask the above contacts to add raw data files (csv or Google Sheet) to the [`data/` folder](https://drive.google.com/drive/folders/1lATnL-JyDMUtL9eV1YXyX-_2iFVmSCsT?usp=sharing) of the shared Bren Dashboard Google Drive (Sam or Jamie can provide access).
