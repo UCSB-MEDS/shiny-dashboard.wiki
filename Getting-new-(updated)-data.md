@@ -11,7 +11,7 @@ Updates to the Bren Student Data Explorer have historically (2022 - 2024) occurr
 
 # Getting raw data
 
-The following contacts should add raw data to the shared Bren Dashboard Google Drive. Sam Shanny-Csik or Jamie Montgomery can provide access to Drive as needed:
+The following contacts should add raw data to the shared Bren Dashboard Google Drive. Sam Shanny-Csik (scsik@ucsb.edu) or Jamie Montgomery (jmontgomery@bren.ucsb.edu) can provide access to Drive as needed:
 
 | Name            | Department                   | Contact                | # of files requested                                            | Google Drive folder (for raw data)                                                                                                                                                                                                                    | File naming structure                                                                                              |
 |-----------------|------------------------------|------------------------|-----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
