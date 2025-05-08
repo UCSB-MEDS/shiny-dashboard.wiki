@@ -1,0 +1,5 @@
+1. Open the [Bren Dashboard](https://drive.google.com/drive/u/0/folders/0AEvUaJr6qqFLUk9PVA) shared Drive (Sam Shanny-Csik or Jamie Montgomery can provide access) and navigate to the [`data/career/raw-data/`](https://drive.google.com/drive/u/0/folders/1IVix2exiOE81QjVA043qR-NCz3Q1hnoJ) folder.
+2. Create a new year folder (`YYYY/`, e.g. `2024/`) within both the [`MESM/`](https://drive.google.com/drive/u/0/folders/1IUWqLLfBxRWsRtw59ooW4xHWwxBrvR03) & [`MEDS/`](https://drive.google.com/drive/u/0/folders/19GzdzSdYK2w5710XWahvSQ_sijTByQ24) directories
+3. Add both the **Initial Placement** and **Active Placement** files to the appropriate program/year directory
+4. Convert all files to Google Sheets (as necessary; opening an `.xlsx` file in Google Drive *should* save a second version as a Google Sheet; if that doesn't work, copy/paste contents into a new Google Sheet)
+5. Move any `.xslx` files to `data/career/raw-data/xlsx files (original)`, for organization's sake
