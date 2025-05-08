@@ -7,7 +7,7 @@ Updates to the Bren Student Data Explorer have historically (2022 - 2024) occurr
 | April / May        | Add updated career placement data for the prior year (e.g. we add career placement data for the Class of 2024 in Spring 2025) & add admissions data for the upcoming year (e.g. we add admissions data for the incoming Class of 2025 in Spring 2025)                                                                                                                                                                                                           |
 | October / November | Update admissions data based on last-minute changes to admits (i.e. it is not unusual to have some amount of "melt" e.g. admits who SIRed "Yes" but ultimately don't show up for the start of the program, decide to leave during the the first few weeks of the program, defer until the following year, etc.). We want to account for these students so that the dashboard data reflects our programs' number of enrolled students as accurately as possible. |
 
-# Getting raw data
+# Acquiring & saving raw data
 
 Please consult the following table for information on who to request raw data from, and where those raw data files should be stored with in the Bren Dashboard Google Drive. You can expect to receive raw data to be in the form of an `.xlsx` file or Google Sheet. Sam Shanny-Csik (scsik@ucsb.edu) or Jamie Montgomery (jmontgomery@bren.ucsb.edu) can provide access to Drive, as needed:
 
