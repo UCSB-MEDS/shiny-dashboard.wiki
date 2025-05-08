@@ -13,11 +13,11 @@
 
 See the [Getting new (updated) data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Getting-new-(updated)-data) wiki.
 
+# 3. Process raw data
+
+
+
 # tbd
 
-- Create a `data/` folder in each of the three cloned repositories (for confidentiality purposes, data are added to each repo's `.gitignore` and therefore will not exist in the cloned repositories).
-
-# tbd
-
-- Process new career and admissions data
+- Create a `data/` folder in each of the three cloned repositories (for confidentiality purposes, data are added to each repo's `.gitignore` 
 - Add necessary data files to the `data/` folder of each repository:
