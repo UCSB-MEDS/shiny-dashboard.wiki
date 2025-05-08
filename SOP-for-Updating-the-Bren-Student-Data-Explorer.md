@@ -1,8 +1,6 @@
 (This is a modified / updated version of the [original SOP](https://docs.google.com/document/d/1ibdTt1KVG3TjUAJ8tIk567bg8sinbVG8KbMmRmD0UHI/edit?tab=t.0) in Google Drive)
 
-#
-
-# Setup
+# 1. Setup
 
 1. Get access to the [Bren Dashboard Shared Google Drive](https://drive.google.com/drive/u/0/folders/0AEvUaJr6qqFLUk9PVA) (need to be added as a member by Jamie Montgomery or Sam Shanny-Csik)
 2. Get added as a collaborator to the [UCSB-MEDS](https://github.com/UCSB-MEDS) GitHub Organization and **clone** the following repos:
@@ -11,9 +9,9 @@
 - [`career-data`](https://github.com/UCSB-MEDS/career-data) *(private)*
 - [`admissions-data`](https://github.com/UCSB-MEDS/admissions-data) *(private)*
 
-# Get data
+# 2. Get data
 
-Find information on the [Getting new (updated) data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Getting-new-(updated)-data) wiki.
+See the [Getting new (updated) data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Getting-new-(updated)-data) wiki.
 
 # tbd
 
