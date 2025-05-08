@@ -2,14 +2,14 @@
 
 # 1. Setup
 
-1. Get access to the [Bren Dashboard Shared Google Drive](https://drive.google.com/drive/u/0/folders/0AEvUaJr6qqFLUk9PVA) (need to be added as a member by Sam Shanny-Csik or Jamie Montgomery)
-2. Get added as a collaborator to the [UCSB-MEDS](https://github.com/UCSB-MEDS) GitHub Organization and **clone** the following repos (can be added by Sam Shanny-Csik or Jamie Montgomery):
+1. Get access to the [Bren Dashboard](https://drive.google.com/drive/u/0/folders/0AEvUaJr6qqFLUk9PVA) Shared Google Drive (Sam Shanny-Csik or Jamie Montgomery can provide access)
+2. Get added as a collaborator to the [UCSB-MEDS](https://github.com/UCSB-MEDS) GitHub Organization and **clone** the following repos (Sam Shanny-Csik or Jamie Montgomery can add collaborators):
 
 - [`shiny-dashboard`](https://github.com/UCSB-MEDS/shiny-dashboard) (public)
 - [`career-data`](https://github.com/UCSB-MEDS/career-data) *(private)*
 - [`admissions-data`](https://github.com/UCSB-MEDS/admissions-data) *(private)*
 
-# 2. Get data
+# 2. Get new raw data
 
 See the [Getting new (updated) data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Getting-new-(updated)-data) wiki.
 
