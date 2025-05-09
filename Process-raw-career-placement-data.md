@@ -1,5 +1,7 @@
 **IMPORTANT:** In an ideal world, the format of these raw career data remain consistent from year to year...however slight changes to column names, additional / missing columns, etc. have necessitated updates to the data processing / cleaning pipeline. If the code breaks while trying to process new data, you will need to do a bit of sleuthing and update the code, as necessary.
 
+**ADDITIONALLY:** The steps below are for the initial processing of MESM & MEDS career placement (initial & active) data -- this primarily includes adding columns for program acronym (`program`) and graduation year (`year`), and ensuring that they same columns exist across yers so that they can be combined into two tidy data frames (one for MESM and one for MEDS). *Additional cleaning is required (e.g. ensuring state names and abbreviations are consistent, removing student melt, etc.). Cleaning steps are described in later sections of this wiki.*
+
 # 1. Convert raw data to Google Sheets
 
 1. Open the [Bren Dashboard](https://drive.google.com/drive/u/0/folders/0AEvUaJr6qqFLUk9PVA) shared Drive (Sam Shanny-Csik or Jamie Montgomery can provide access) and navigate to the [`data/career/raw-data/`](https://drive.google.com/drive/u/0/folders/1IVix2exiOE81QjVA043qR-NCz3Q1hnoJ) folder.
@@ -17,7 +19,7 @@ We use the [`{googlesheets4}` package](https://googlesheets4.tidyverse.org/) to 
 
 <img src="https://github.com/user-attachments/assets/8cc6ee9c-052c-4adb-8ad7-a7db164ff4c6" height="500">
 
-# 3. Process / clean data
+# 3. Process / harmonize data
 
 The [`career-data` repository](https://github.com/UCSB-MEDS/career-data) houses three custom functions and one cleaning file (`clean-career-data.qmd`) which calls those functions to read in (`read_career()`) and process initial (`clean_placement()`)and active (`clean_status()`) placement data:
 
