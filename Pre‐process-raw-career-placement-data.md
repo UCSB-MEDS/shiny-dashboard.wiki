@@ -19,7 +19,7 @@ We use the [`{googlesheets4}` package](https://googlesheets4.tidyverse.org/) to 
 
 <img src="https://github.com/user-attachments/assets/8cc6ee9c-052c-4adb-8ad7-a7db164ff4c6" height="500">
 
-# 3. Process / harmonize data
+# 3. Pre-process / harmonize data
 
 The [`career-data` repository](https://github.com/UCSB-MEDS/career-data) houses three custom functions and one processing file (`process-career-data.qmd`) which calls those functions to read in (`read_career()`) and process initial (`process_placement()`) and active (`process_status()`) placement data:
 
