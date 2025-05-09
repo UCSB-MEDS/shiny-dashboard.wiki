@@ -13,7 +13,7 @@
 
 # 2. Get shareable links
 
-We use the [`{googlesheets4}` package](https://googlesheets4.tidyverse.org/) to read raw data directly into `process-career-data.qmd` (see [`career-data` repo](https://github.com/UCSB-MEDS/career-data/blob/main/wrangling.Rmd)). This requires a shareable link:
+We use the [`{googlesheets4}` package](https://googlesheets4.tidyverse.org/) to read raw data directly into [`process-career-data.qmd`](https://github.com/UCSB-MEDS/career-data/blob/main/process-career-data.qmd) (see [`career-data` repo](https://github.com/UCSB-MEDS/career-data/blob/main/wrangling.Rmd)). This requires a shareable link:
 
 1. From an open Google Sheet, click **Share** > make sure **General access** is set to **"Restricted"** > **Copy link**. It should look something like this:
 
