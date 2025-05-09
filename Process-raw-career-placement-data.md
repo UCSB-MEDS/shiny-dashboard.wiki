@@ -13,7 +13,7 @@
 
 # 2. Get shareable links
 
-We use the [`{googlesheets4}` package](https://googlesheets4.tidyverse.org/) to read raw data directly into `clean-career-data.qmd` (see [`career-data` repo](https://github.com/UCSB-MEDS/career-data/blob/main/wrangling.Rmd)). This requires a shareable link:
+We use the [`{googlesheets4}` package](https://googlesheets4.tidyverse.org/) to read raw data directly into `process-career-data.qmd` (see [`career-data` repo](https://github.com/UCSB-MEDS/career-data/blob/main/wrangling.Rmd)). This requires a shareable link:
 
 1. From an open Google Sheet, click **Share** > make sure **General access** is set to **"Restricted"** > **Copy link**. It should look something like this:
 
@@ -21,9 +21,9 @@ We use the [`{googlesheets4}` package](https://googlesheets4.tidyverse.org/) to 
 
 # 3. Process / harmonize data
 
-The [`career-data` repository](https://github.com/UCSB-MEDS/career-data) houses three custom functions and one cleaning file (`clean-career-data.qmd`) which calls those functions to read in (`read_career()`) and process initial (`clean_placement()`)and active (`clean_status()`) placement data:
+The [`career-data` repository](https://github.com/UCSB-MEDS/career-data) houses three custom functions and one processing file (`process-career-data.qmd`) which calls those functions to read in (`read_career()`) and process initial (`process_placement()`) and active (`process_status()`) placement data:
 
-1. Open `clean-career-data.qmd` in your cloned `career-data` project
+1. Open `process-career-data.qmd` in your cloned `career-data` project
 2. Add the shareable Google Sheets links to the appropriate lists in section `1. READ IN DATA`. *Do not delete links from past years.* It is also helpful to add a short annotation next to the link with the year. E.g. MEDS initial placement data is read in and saved to a list called, `meds_placement_list` like this:
 
 ```
@@ -33,6 +33,24 @@ meds_placement_list <- read_career(link_str = c("https://docs.google.com/spreads
                                                 "https://docs.google.com/spreadsheets/d/1JIRt6VDXlsAYoJI_KOYo85DjyvbVl7ppWpe3yxGQhRk/edit?usp=sharing")) # MEDS IP 2024
 ```
 
-3. After adding any new Google Sheet links, read in the data by running all code in section 1. If this is your first time u sing the `{googlesheets4}` package,  you'll need to set up your account authentication (follow the prompts, which will likely be displayed when you first run `mesm_placement_list <- read_career(link_str = ...)`. If it's been a while since you've used `{googlesheets4}`, you may need ot go through a similar process to re-authenticate (again, follow the prompts).
-4. Run sections 2 & 3 to clean all MESM and MEDS initial placement and status (active placement) data
-4. Run section 4 to write cleaned data to `.rds` files. It's helpful to update the file names to include the range of years (e.g. `meds_placement_2021_2024.rds`)
+3. After adding any new Google Sheet links, read in the data by running all code in section 1. If this is your first time u sing the `{googlesheets4}` package,  you'll need to set up your account authentication (follow the prompts, which will likely be displayed when you first run `mesm_placement_list <- read_career(link_str = ...)`. If it's been a while since you've used `{googlesheets4}`, you may need to go through a similar process to re-authenticate (again, follow the prompts).
+4. Run section 2 process all MESM & MEDS initial placement data
+5. Open the `process_status.R` file inside the `R/` directory. Add a new `stringr::str_detect(campaign_name, "YYYY" == TRUE ~ YYYY` line to the following code, ensuring that `YYYY` matches that of the new file.
+
+```
+data <- data |> 
+      clean_names() |>
+      mutate(class_year = case_when(
+        stringr::str_detect(campaign_name, "2019") == TRUE ~ 2019,
+        stringr::str_detect(campaign_name, "2020") == TRUE ~ 2020,
+        stringr::str_detect(campaign_name, "2021") == TRUE ~ 2021,
+        stringr::str_detect(campaign_name, "2022") == TRUE ~ 2022,
+        stringr::str_detect(campaign_name, "2023") == TRUE ~ 2023,
+        stringr::str_detect(campaign_name, "2024") == TRUE ~ 2024,
+        # ADD NEW LINE HERE
+      )) |> 
+      select(-any_of(c("contact_count", "campaign_id", "x2"))) # removes columns if they exist (some years have them, others don't)
+```
+
+6. Run section 3 to process all MESM and MEDS status (active placement) data
+7. Run section 4 to write processed data to `.rds` files. It's helpful to **update the file names to include the range of years** (e.g. `meds_placement_2021_2024.rds`)
