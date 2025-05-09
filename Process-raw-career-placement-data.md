@@ -7,6 +7,7 @@
 3. Add both the **Initial Placement** and **Active Placement** files to the appropriate program/year directory
 4. Convert all files to Google Sheets, as necessary -- open `.xlsx` file, then click **File** > **Save as Google Sheets**
 5. Move any `.xslx` files to `data/career/raw-data/xlsx files (original)`, for organization's sake
+6. Manually remove any accessory header rows, footer rows, or preceding extra columns from the Google Sheets (often in Active Placement files; the code currently does not automate this process)
 
 # 2. Get shareable links
 
@@ -32,4 +33,4 @@ meds_placement_list <- read_career(link_str = c("https://docs.google.com/spreads
 
 3. After adding any new Google Sheet links, read in the data by running all code in section 1. If this is your first time u sing the `{googlesheets4}` package,  you'll need to set up your account authentication (follow the prompts, which will likely be displayed when you first run `mesm_placement_list <- read_career(link_str = ...)`. If it's been a while since you've used `{googlesheets4}`, you may need ot go through a similar process to re-authenticate (again, follow the prompts).
 4. Run sections 2 & 3 to clean all MESM and MEDS initial placement and status (active placement) data
-4. Run section 4 to write cleaned data to `.rds` files. It's helpful to update the file names to include the range of years (e.g. `meds_placement_22_24.rds`)
+4. Run section 4 to write cleaned data to `.rds` files. It's helpful to update the file names to include the range of years (e.g. `meds_placement_2021_2024.rds`)
