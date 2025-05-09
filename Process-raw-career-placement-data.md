@@ -19,4 +19,15 @@ We use the [`{googlesheets4}` package](https://googlesheets4.tidyverse.org/) to 
 The [`career-data` repository](https://github.com/UCSB-MEDS/career-data) houses three custom functions and one cleaning file (`clean-career-data.qmd`) which calls those functions to read in (`read_career()`) and process initial (`clean_placement()`)and active (`clean_status()`) placement data:
 
 1. Open `clean-career-data.qmd` in your cloned `career-data` project
-2. Add the shareable Google Sheets links to the appropriate lists in section `1. READ IN DATA`. *Do not delete links from past years.*
+2. Add the shareable Google Sheets links to the appropriate lists in section `1. READ IN DATA`. *Do not delete links from past years.* It is also helpful to add a short annotation next to the link with the year. E.g. MEDS initial placement data is read in and saved to a list called, `meds_placement_list` like this:
+
+```
+# INITIAL PLACEMENT (IP) ----
+meds_placement_list <- read_career(link_str = c("https://docs.google.com/spreadsheets/d/1jNOfvnUGeg0EjCqFI4KktFv-lWsKI2ttj7BCDj-KZGg/edit?usp=sharing", # MEDS IP 2022
+                                                "https://docs.google.com/spreadsheets/d/1WA5c-1iufh2O5_olumq4IE6oN1o-n1rCvrh9gg2WGbs/edit?usp=sharing", # MEDS IP 2023
+                                                "https://docs.google.com/spreadsheets/d/1JIRt6VDXlsAYoJI_KOYo85DjyvbVl7ppWpe3yxGQhRk/edit?usp=sharing")) # MEDS IP 2024
+```
+
+3. After adding any new Google Sheet links, read in the data by running all code in section 1. If this is your first time u sing the `{googlesheets4}` package,  you'll need to set up your account authentication (follow the prompts, which will likely be displayed when you first run `mesm_placement_list <- read_career(link_str = ...)`. If it's been a while since you've used `{googlesheets4}`, you may need ot go through a similar process to re-authenticate (again, follow the prompts).
+4. Run sections 2 & 3 to clean all MESM and MEDS initial placement and status (active placement) data
+4. Run section 4 to write cleaned data to `.rds` files. It's helpful to update the file names to include the range of years (e.g. `meds_placement_22_24.rds`)
