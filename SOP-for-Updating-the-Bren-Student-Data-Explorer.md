@@ -11,11 +11,11 @@
 
 # 2. Get new raw data
 
-See the [Getting new (updated) data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Getting-new-(updated)-data) wiki.
+Follow the steps outlined in the [Getting new (updated) data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Getting-new-(updated)-data) wiki.
 
-# 3. Process raw data
+# 3. Pre-process raw data
 
-
+Follow the steps outlined in the [Process raw career placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Process-raw-career-placement-data) wiki.
 
 # tbd
 
