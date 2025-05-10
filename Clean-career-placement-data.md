@@ -33,4 +33,3 @@ Follow these same steps for each of the above files.
 3. Inspect the resulting data frame. **Newly added data almost always necessitate additional data cleaning -- update the cleaning pipeline in section 1 accordingly.**
 4. Run section 2 to write cleaned data to file with the name `*_placement_cleaned.rds`. This code should save this file to the repo's `data/` directory.
 
-
