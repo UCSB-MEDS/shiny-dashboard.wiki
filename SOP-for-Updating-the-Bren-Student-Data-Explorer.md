@@ -1,4 +1,4 @@
-(This is a modified / updated version of the [original SOP](https://docs.google.com/document/d/1ibdTt1KVG3TjUAJ8tIk567bg8sinbVG8KbMmRmD0UHI/edit?tab=t.0) in Google Drive)
+
 
 # 1. Setup
 
@@ -21,7 +21,15 @@ Follow the steps outlined in the [Pre-process raw career placement data](https:/
 
 Follow the steps outlined in the [Clean career placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-career-placement-data) wiki.
 
+# 5. Clean domestic job placement data
+
+Follow the steps outline in the [Clean domestic job placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-domestic-job-placement-data) wiki
+
 # tbd
 
 - Create a `data/` folder in each of the three cloned repositories (for confidentiality purposes, data are added to each repo's `.gitignore` 
 - Add necessary data files to the `data/` folder of each repository:
+
+---
+
+*(This is a modified / updated version of the [original SOP](https://docs.google.com/document/d/1ibdTt1KVG3TjUAJ8tIk567bg8sinbVG8KbMmRmD0UHI/edit?tab=t.0) in Google Drive)*
