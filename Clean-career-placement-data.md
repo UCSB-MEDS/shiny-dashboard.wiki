@@ -2,6 +2,7 @@ Raw (pre-processed) career placement data still need to be cleaned. Some example
 
 - ensure all initial job placement location names are consistent (e.g. USA vs US vs United States)
 - fixing oddly formatted location names
+- add missing state when city is available (or vice versa)
 - ensuring no redundant alumni (in case they filled out the career survey more than once when they accepted a new position)
 - etc.
 
