@@ -1,1 +1,34 @@
-Welcome to the Bren Student Data Explorer wiki!
+# Welcome to the Bren Student Data Explorer Wiki!
+
+Here, you will find important documentation and detailed instructions for updating and maintaining the Bren Student Data Explorer. **Check out the [Standard Operating Procedure (SOP)](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/SOP-for-Updating-the-Bren-Student-Data-Explorer) to get started.**
+
+# What is the Bren Student Data Explorer?
+
+The [Bren Student Data Explorer](https://shinyapps.bren.ucsb.edu/student-data-explorer/) is an interactive web application built to visualize admissions and career outcome data of current students and recent graduates. It includes demographics of all Bren students and career outcomes for master’s students (MEDS & MESM). We developed this explorer with the intention of supporting:
+
+- Prospective students in their decision-making as they explore different Bren School degree programs 
+- Bren staff across all units to offer relevant information for strategic planning and reporting requirements
+- All Bren communities and stakeholders from past, present, and future by creating data transparency and data integrity through an accessible application
+
+The visualizations and statistics presented are generated using data from the following sources:
+
+- Bren admissions data from UCSB Graduate Division (five most recent years)
+- Bren Career Team (three most recent years)
+
+<img width="800" src="https://github.com/user-attachments/assets/69c0fc2e-9275-4ea6-9bf0-12f5ead5055a" />
+
+# Who build it, and who's responsible for it now?
+
+This dashboard was originally developed by MEDS 2022 Alum & Bren R Shiny Developer Fellow, [Halina Do-Linh](https://github.com/hdolinh/). The following staff have played important roles in advising and supporting the continued development of the dashboard:
+
+- [Jamie Montgomery](https://bren.ucsb.edu/people/jamie-montgomery) (MEDS Program Coordinator)
+- **[Sam Shanny-Csik](https://github.com/samanthacsik) (Data Training Coordinator & Lecturer) -- primary maintainer and point person for this dashboard**
+- [Miya Scheble](https://bren.ucsb.edu/people/miya-scheble) (MEDS Career Development Program Manager)
+- [Amanda Asquith-Caya](https://bren.ucsb.edu/people/amanda-asquith-caya) (Director of Career Advancement and Program Services)
+- [Kristine Duarte](https://bren.ucsb.edu/people/kristine-duarte) (Director of Admissions and Student Affairs)
+- [Kimberly Yom](https://bren.ucsb.edu/people/kimberly-yom) (Bren Admissions and Student Affairs Coordinator)
+- [Kat Le](https://bren.ucsb.edu/people/kat-le) (Technical Applications Manager)
+
+Past contributors include: 
+
+- [Kristi Birney](https://bren.ucsb.edu/people/kristi-birney) (Bren Career Team, now at Rincon Consultants)
