@@ -1,4 +1,4 @@
-
+Carefully review and follow this Standard Operating Procedure when making update to the Bren Student Data Explorer. Contact Sam Shanny-Csik (scsik@ucsb.edu) with any questions.
 
 # 1. Setup
 
@@ -8,6 +8,16 @@
 - [`shiny-dashboard`](https://github.com/UCSB-MEDS/shiny-dashboard) (public)
 - [`career-data`](https://github.com/UCSB-MEDS/career-data) *(private)*
 - [`admissions-data`](https://github.com/UCSB-MEDS/admissions-data) *(private)*
+
+3. Work on branches when updating any of the repositories. In the terminal, run the following lines, one-by-one, to create a new branch. One complete, you can edit files and add / commit / push as normal.
+
+```
+# create a new local branch (e.g. csik-spring25-career-updates)
+git checkout -b name-of-branch
+
+# push local branch to GitHub
+git push -u origin name-of-branch
+```
 
 # 2. Get new raw data
 
@@ -23,12 +33,12 @@ Follow the steps outlined in the [Clean career placement data](https://github.co
 
 # 5. Clean domestic job placement data
 
-Follow the steps outline in the [Clean domestic job placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-domestic-job-placement-data) wiki
+Follow the steps outline in the [Clean domestic job placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-domestic-job-placement-data) wiki.
 
 # tbd
 
-- Create a `data/` folder in each of the three cloned repositories (for confidentiality purposes, data are added to each repo's `.gitignore` 
-- Add necessary data files to the `data/` folder of each repository:
+- merge branches into `main`
+- contact Kat Le for deployment on Bren Servers
 
 ---
 
