@@ -33,7 +33,7 @@ Complete the following and familiarize yourself with the shared Google Drive and
 - [career-data](https://github.com/UCSB-MEDS/career-data) (private; for pre-processing career outcomes data)
 - [admissions-data](https://github.com/UCSB-MEDS/admissions-data) (private; for pre-processing admissions / demographics data)
 
-3. **Work on branches when updating any of the repositories.** In the terminal, run the following lines, one-by-one, to create a new branch. One complete, you can edit files and add / commit / push as normal.
+3. **Create branches before beginning any work in the above repositories.** In the terminal, run the following lines, one-by-one, to create a new branch. One complete, you can edit files and add / commit / push as normal.
 
 ```
 # create a new local branch (e.g. csik-spring25-career-updates)
