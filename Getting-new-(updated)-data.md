@@ -1,3 +1,5 @@
+*See [note](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Home/_edit#data-update-schedule) on the ideal dashboard update schedule.*
+
 # Acquiring & saving raw data
 
 Please consult the following table for information on who to request raw data from, and where those raw data files should be stored within the Bren Dashboard Google Drive. You can expect to receive raw data to be in the form of an `.xlsx` or `.csv` file or Google Sheet. Sam Shanny-Csik (scsik@ucsb.edu) or Jamie Montgomery (jmontgomery@bren.ucsb.edu) can provide access to Drive, as needed:
