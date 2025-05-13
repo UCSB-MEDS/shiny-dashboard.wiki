@@ -1,5 +1,3 @@
-# 1. Update `global.R`
-
 `global.R` is a script for storing commonly used pieces of logic and objects that you want available to both `ui.R` and `server.R`. It's great for reducing redundant code. Here, we'll load necessary packages, import our data, create some variables and some data frames based on our imported data, etc. You will need to update `global.R` each time new data are added, following these steps:
 
 1. **Filter initial career placement data for the three most recent years:** This dashboard displays career placement data for only the three most recent graduating classes. We made this choice primarily because starting salaries from earlier years may not reflect current hiring trends due to factors like inflation. Update the filter statements where we generate the two objects named `mesm_placement` and `meds_placement`. E.g.: 
