@@ -2,22 +2,7 @@ Carefully review and follow this Standard Operating Procedure when making update
 
 # 1. Setup
 
-1. Get access to the [Bren Dashboard](https://drive.google.com/drive/u/0/folders/0AEvUaJr6qqFLUk9PVA) Shared Google Drive (Sam Shanny-Csik or Jamie Montgomery can provide access)
-2. Get added as a collaborator to the [UCSB-MEDS](https://github.com/UCSB-MEDS) GitHub Organization and **clone** the following repos (Sam Shanny-Csik or Jamie Montgomery can add collaborators):
-
-- [`shiny-dashboard`](https://github.com/UCSB-MEDS/shiny-dashboard) (public)
-- [`career-data`](https://github.com/UCSB-MEDS/career-data) *(private)*
-- [`admissions-data`](https://github.com/UCSB-MEDS/admissions-data) *(private)*
-
-3. Work on branches when updating any of the repositories. In the terminal, run the following lines, one-by-one, to create a new branch. One complete, you can edit files and add / commit / push as normal.
-
-```
-# create a new local branch (e.g. csik-spring25-career-updates)
-git checkout -b name-of-branch
-
-# push local branch to GitHub
-git push -u origin name-of-branch
-```
+Follow the steps outlined in the [Setup](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Setup) wiki.
 
 # 2. Get new raw data
 
