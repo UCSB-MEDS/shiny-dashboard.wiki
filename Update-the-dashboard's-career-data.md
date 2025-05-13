@@ -17,3 +17,11 @@ meds_placement <- readRDS("data/meds_placement_cleaned.rds") |> filter(year %in%
 mesm_status <- readRDS("data/mesm_status_2019_2024.rds") |> filter(class_year %in% c(2022:2024)) 
 meds_status <- readRDS("data/meds_status_2022_2024.rds") |> filter(class_year %in% c(2022:2024)) 
 ```
+
+3. **Update `curr_grad_year` to the most recent graduating class** for which we have career outcome data. For example, in Spring 2025 we made updates to the dashboard to display career outcome data for MEDS/MESM graduating classes of 2022-2024. Therefore, `curr_grad_year` was set to 2024:
+
+```
+#..............set most recent graduated class year..............
+# career data for graduating classes of 202* used in career tab 
+curr_grad_year <- 2024
+```
