@@ -17,4 +17,4 @@ meds_placement <- readRDS(here::here("bren-student-data-explorer", "data", "meds
 
 4. Run sections 1 & 2 to join initial job placement data to US state geometries, then count the number of placements per state for both MESM and MEDS.
 
-5. Run section 3 to write both data frames (`mesm_domestic_stats_geoms` & `meds_domestic_stats_geoms`) to file at `bren-student-data-explorer/data/`
+5. Run section 3 to write both data frames (`mesm_domestic_stats_geoms` & `meds_domestic_stats_geoms`) to file at `bren-student-data-explorer/data/` -- they will be named `mesm_domestic_placement_data.rds` and `meds_domestic_placement_data.rds`.
