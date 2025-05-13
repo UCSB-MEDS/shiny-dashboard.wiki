@@ -11,7 +11,7 @@ Complete the following and familiarize yourself with the shared Google Drive and
 |                   └── original-xlsx-files/                  # original raw data from career team
 |                   └── MESM/                                 # raw MESM career outcomes data, converted to Google Sheets, and organized into year directories (1 initial placement & 1 active placement file per year)
 |                   └── MEDS/                                 # raw MEDS career outcomes data, converted to Google Sheets, and organized into year directories (1 initial placement & 1 active placement file per year)
-|           └── processed-data/                               # pre-processsed data (saved as .rds files); to be added to `shiny-dashboard/` repo for additional cleaning before being used by dashboard
+|           └── processed-data/                               # pre-processsed data (saved as .rds files); to be added to `shiny-dashboard` repo for additional cleaning before being used by dashboard
 |                    └── 20**/                                # seperate directories for each year 
 |                          └── mesm_placement_20XX_20XX.rds   # mesm initial job placements across years
 |                          └── meds_placement_20XX_20XX.rds   # meds initial job placements across years
