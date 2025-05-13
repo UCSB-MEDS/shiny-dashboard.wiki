@@ -17,7 +17,7 @@ The visualizations and statistics presented are generated using data from the fo
 
 <img width="800" src="https://github.com/user-attachments/assets/69c0fc2e-9275-4ea6-9bf0-12f5ead5055a" />
 
-# Who build it, and who's responsible for it now?
+# Who built it, and who's responsible for it now?
 
 This dashboard was originally developed by MEDS 2022 Alum & Bren R Shiny Developer Fellow, [Halina Do-Linh](https://github.com/hdolinh/). The following staff have played important roles in advising and supporting the continued development of the dashboard:
 
