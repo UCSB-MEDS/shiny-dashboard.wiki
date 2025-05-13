@@ -10,13 +10,29 @@ Follow the steps outlined in the [Getting new (updated) data](https://github.com
 
 # 3. Pre-process raw data
 
+## 3a. Pre-process raw career placement data
+
 Follow the steps outlined in the [Pre-process raw career placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Pre%E2%80%90process-raw-career-placement-data) wiki.
 
-# 4. Clean career placement data
+## 3b. Pre-process raw admissions data
 
-Follow the steps outlined in the [Clean career placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-career-placement-data) wiki.
+*coming soon*
 
-# 5. Clean domestic job placement data
+# 4. Copy pre-processed data to [shiny-dashboard](https://github.com/UCSB-MEDS/shiny-dashboard) repo
+
+*coming soon*
+
+# 5. Clean data
+
+## 5a. Clean career data
+
+Clean career placement data following the steps outlined in the [Clean career placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-career-placement-data) wiki.
+
+## 5b. Clean admissions data 
+
+*coming soon*
+
+## 5c. Clean domestic job placement data
 
 Follow the steps outline in the [Clean domestic job placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-domestic-job-placement-data) wiki.
 
