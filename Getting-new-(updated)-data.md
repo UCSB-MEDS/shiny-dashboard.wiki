@@ -1,4 +1,4 @@
-*See [note](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Home/_edit#data-update-schedule) on the ideal dashboard update schedule.*
+*See [note](https://github.com/UCSB-MEDS/shiny-dashboard/wiki#data-update-schedule) on the ideal dashboard update schedule.*
 
 # Acquiring & saving raw data
 
