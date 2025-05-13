@@ -1,4 +1,4 @@
-Carefully review and follow this Standard Operating Procedure when making update to the Bren Student Data Explorer. Contact Sam Shanny-Csik (scsik@ucsb.edu) with any questions.
+Carefully review and follow this Standard Operating Procedure when making updates to the Bren Student Data Explorer. Contact Sam Shanny-Csik (scsik@ucsb.edu) with any questions.
 
 # 1. Setup
 
