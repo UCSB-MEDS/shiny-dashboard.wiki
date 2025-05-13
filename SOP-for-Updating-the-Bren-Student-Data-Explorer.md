@@ -20,7 +20,7 @@ Follow the steps outlined in the [Clean career placement data](https://github.co
 
 Follow the steps outline in the [Clean domestic job placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-domestic-job-placement-data) wiki.
 
-# 6. Update the dashboard's career data
+# tbd. Update the dashboard's career data
 
 Follow the steps outlined in the [Update the dashboard's career data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Update-the-dashboard's-career-data) wiki.
 
