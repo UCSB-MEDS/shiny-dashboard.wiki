@@ -32,7 +32,7 @@ Follow these same steps for each of the above files.
 1. In section 0, update the file name within `readRDS()` to match the new pre-processed data file name (this should only mean changing the year range suffix of the file name).
 2. Run the existing data cleaning pipeline in section 1. 
 3. Inspect the resulting data frame. **Newly added data almost always necessitate additional data cleaning -- update the cleaning pipeline in section 1 accordingly.**
-4. Run section 2 to write cleaned data to file with the name `*_placement_cleaned.rds`. This code should save this file to the repo's `data/` directory.
+4. Run section 2 to write cleaned data to file with the name `*_placement_cleaned.rds`. This code should save this file to the repo's `bren-student-data-explorer/data/` directory.
 
 ---
 
