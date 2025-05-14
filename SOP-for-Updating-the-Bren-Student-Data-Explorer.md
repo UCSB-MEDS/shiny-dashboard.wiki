@@ -18,6 +18,8 @@ Follow the steps outlined in the [Pre-process raw career placement data](https:/
 
 *coming soon*
 
+- use `admissions-data` repo
+
 # 4. Copy pre-processed data to [shiny-dashboard](https://github.com/UCSB-MEDS/shiny-dashboard) repo
 
 *coming soon*
@@ -32,6 +34,9 @@ Clean career placement data following the steps outlined in the [Clean career pl
 
 *coming soon*
 
+- update file name `apps <- readRDS(here::here("raw-data", "apps_2017_2024.rds"))`
+- add new section for assigning `admission_year`
+
 ## 5c. Clean domestic job placement data
 
 Follow the steps outline in the [Clean domestic job placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-domestic-job-placement-data) wiki.
@@ -39,6 +44,8 @@ Follow the steps outline in the [Clean domestic job placement data](https://gith
 # tbd. Update the dashboard's career data
 
 Follow the steps outlined in the [Update the dashboard's career data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Update-the-dashboard's-career-data) wiki.
+
+# tbd. Update dashboard text elements
 
 # tbd
 
