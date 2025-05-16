@@ -51,7 +51,7 @@ Originally, only graduates who selected "Bren School Network" were included in t
 
 ***(uses `meds_placement` & `mesm_placement` data frames)***
 
-<img src="https://github.com/user-attachments/assets/22c99d2d-dfaa-4e41-aded-f641ac5cadc6" width="530">
+<img src="https://github.com/user-attachments/assets/22c99d2d-dfaa-4e41-aded-f641ac5cadc6" width="500">
 <img src="https://github.com/user-attachments/assets/db1d53d7-1d61-40b9-9ae5-3f47bc789411" width="500">
 
 Graduates who report having accepted a job in the Career Exit Survey also may indicate the employer's name (see `employer_account_name` variable) and sector (see `employer_sector` variable). These are grouped by employer, counted, and represented in the Initial Employers and Sectors table. Graduates also report their position title (see `job_title` variable), which are separately grouped by title, counted, and represented in the Job Titles table. Job titles are separated from employers to protect alumni confidentiality. 
