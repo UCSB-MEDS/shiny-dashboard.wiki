@@ -1,6 +1,10 @@
 # Welcome to the Bren Student Data Explorer Wiki!
 
-Here, you will find important documentation and detailed instructions for updating and maintaining the Bren Student Data Explorer. **Check out the [Standard Operating Procedure (SOP)](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/SOP-for-Updating-the-Bren-Student-Data-Explorer) to get started.**
+Here, you will find important documentation and detailed instructions for updating and maintaining the Bren Student Data Explorer. We recommend reviewing materials in the following order:
+
+1. Read through the contents of this home page for some brief, initial context and learning about important contacts
+2. Review the [Definitions & important notes wiki](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Definitions-&-important-notes)
+3. Review / work your way through the [Standard Operating Procedure (SOP)](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/SOP-for-Updating-the-Bren-Student-Data-Explorer) wiki (it may be helpful to return / refer back to the definitions pages throughout)
 
 # What is the Bren Student Data Explorer?
 
