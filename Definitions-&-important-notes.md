@@ -1,4 +1,4 @@
-# Data source descriptions
+# A. Data source descriptions
 
 ## Bren Career Team's Career Exit Survey
 
@@ -9,9 +9,9 @@ There are **four** data sets (two for MEDS, two for MESM) that are generated fro
 - **initial career placement (also referred to as "placement" or "initial placement"):** includes details about first job position taken upon completion of a Bren graduate degree program; only includes data for individuals who reported accepting an offer; separate data sets for MESM & MEDS graduates
 - **active career placement (also referred to as "active placement" or "status"):** includes name, year, and job status; includes individuals who report taking time off from the job search or those who are actively searching (but have not accepted an offer yet); separate data sets for MESM & MEDS graduates
 
-# Dashboard values / viz
+# B. Dashboard values / viz
 
-## Career Outcomes tab
+## i. Career Outcomes tab
 
 ### Green career tab valueBox 
 
@@ -80,3 +80,4 @@ Alumni who report having accepted an international job in the Career Exit Survey
 
 This plot shows counts of alumni who accepted US-based (domestic, within CA & out of state) or international-based positions, by year (see the `location` variable). 
 
+## ii. Demographics tab
