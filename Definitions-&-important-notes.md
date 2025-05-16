@@ -1,8 +1,8 @@
 # Data source descriptions
 
-## Bren Career Team's Job Placement Survey
+## Bren Career Team's Career Exit Survey
 
-Bren graduates (MEDS & MESM only) are prompted to fill out a job placement survey (hereafter referred to as the **"Career Exit Survey"**) , where they can report details of their first post-grad position. Surveys are distributed by the Bren Career Team, and graduates are reminded to complete it upon accepting their first offer. Data are collected from the time students graduate in June, to the following January (~6 months). Not all graduates end up filling out the survey, so the number of **survey respondents** (almost) always is less than the number of **graduates.** The results of this survey feed the **Career Outcomes** tab of the Bren Student Data Explorer.
+Bren graduates (MEDS & MESM only) are prompted to fill out a job placement survey (hereafter referred to as the **"Career Exit Survey"**) between graduation (June) and ~6 months post-graduation (January). The Career Exit Survey requests a report on their current job status and  details about their first post-grad position (if applicable). Surveys are distributed by the Bren Career Team via email, and graduates are reminded to complete it in the months following graduation. Not all graduates complete the survey (it's not mandatory), and those that do are not obligated to report all requested details. The number of **survey respondents** (almost) always is less than the number of **graduates.** The results of this Career Exit Survey feed the **Career Outcomes** tab of the Bren Student Data Explorer.
 
 There are **four** data sets (two for MEDS, two for MESM) that are generated from this survey, pre-processed / cleaned and used throughout the dashboard:
 
@@ -19,9 +19,7 @@ There are **four** data sets (two for MEDS, two for MESM) that are generated fro
 
 ![Screenshot 2025-05-16 at 10 13 35 AM](https://github.com/user-attachments/assets/35303e16-2197-40bd-85be-db37e322ee36)
 
-> X% job-seeking survey respondents from the class of 202X were employed within 6 months after graduation
-
-Graduates report their post-graduation status (see `member_status` variable; e.g. secured a position, actively searching, or taking time off) in the Career Exit Survey. For the purposes of calculating the placement rate, only graduates who were actively seeking employment are included. The placement percentage is calculated as follows:
+Graduates may report their post-graduation status (see `member_status` variable; e.g. secured a position, actively searching, or taking time off) in the Career Exit Survey. For the purposes of calculating the placement rate, only graduates who were actively seeking employment are included. The placement percentage is calculated as follows:
 
 `Placement Rate (%) = (Number of graduates placed in a job) / (Total number of active job seekers who completed the survey)`
 
@@ -33,7 +31,7 @@ Graduates who indicate they are “taking time off from the job search” are ex
  
 ![Screenshot 2025-05-16 at 10 13 47 AM](https://github.com/user-attachments/assets/f539f35d-cdb6-4fa3-82c6-a879da6492ed)
 
-Graduates who report having accepted a job in the Career Exit Survey also report job satisfaction (see `placement_satisfaction` variable). The satisfaction percentage is calculated as follows:
+Graduates who report having accepted a job in the Career Exit Survey also may indicate job satisfaction (see `placement_satisfaction` variable). The satisfaction percentage is calculated as follows:
 
 `Satisfaction Rate (%) = (Number of placed graduates who select being "satisfied" or "very satisfied" with their initial job placement) / (Total number of placed graduates)`
 
@@ -43,8 +41,27 @@ Graduates who report having accepted a job in the Career Exit Survey also report
 
 ![Screenshot 2025-05-16 at 10 13 41 AM](https://github.com/user-attachments/assets/43219d85-02ca-4a18-b7f7-595d9cb4a36b)
 
-Graduates who report having accepted a job in the Career Exit Survey also indicate how they found that position (see the `job_source` variable). The job source percentage is calculated as:
+Graduates who report having accepted a job in the Career Exit Survey also may indicate how they found that position (see the `job_source` variable). The job source percentage is calculated as:
 
 **Job Source (%) = (Number of placed graduates who selected either "Bren School Network" or "Personal/Professional Contacts") / (Total number of placed graduates)**
 
 Originally, only graduates who selected "Bren School Network" were included in this calculation. However, we believe this approach underrepresents the impact of the Bren Career Team’s services. While "Bren School Network" often refers to placements via Bren Connect or other school-sponsored events, the Career Team also plays a key role in preparing students to effectively network and build meaningful professional relationships. Including "Personal/Professional Contacts" better reflects the broader value of the training and support provided by the Career Team.
+
+### Initial Employers and Sectors + Job Titles tables
+
+***(uses `meds_placement` & `mesm_placement` data frames)***
+
+<img src="https://github.com/user-attachments/assets/22c99d2d-dfaa-4e41-aded-f641ac5cadc6" width="530">
+<img src="https://github.com/user-attachments/assets/db1d53d7-1d61-40b9-9ae5-3f47bc789411" width="500">
+
+Graduates who report having accepted a job in the Career Exit Survey also may indicate the employer's name (see `employer_account_name` variable) and sector (see `employer_sector` variable). These are grouped by employer, counted, and represented in the Initial Employers and Sectors table. Graduates also report their position title (see `job_title` variable), which are separately grouped by title, counted, and represented in the Job Titles table. Job titles are separated from employers to protect alumni confidentiality. 
+
+### Domestic Placement map
+
+***(uses `meds_dom_placement_data` & `mesm_dom_placement_data`)***
+
+<img src="https://github.com/user-attachments/assets/7ac14a97-145d-40af-87b1-f7eb267009a8" width="500">
+
+Graduates who report having accepted a job in the Career Exit Survey may also indicate the U.S. state where their employer is located (see the `work_location_state` variable in the `*_placement` data frames). These state responses are grouped, counted, and visualized on a map. States with more working alumni are shown in darker green. Users can hover over a state to see a tooltip displaying the state name and the number of alumni employed there.
+
+
