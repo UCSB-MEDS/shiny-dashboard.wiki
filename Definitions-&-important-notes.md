@@ -6,8 +6,8 @@ Bren graduates (MEDS & MESM only) are prompted to fill out a job placement surve
 
 There are **four** data sets (two for MEDS, two for MESM) that are generated from this survey, pre-processed / cleaned and used throughout the dashboard:
 
-- **initial career placement (also referred to as "placement" or "initial placement"):** includes details about first job position taken upon completion of a Bren graduate degree program; only includes data for individuals who reported accepting an offer; separate data sets for MESM & MEDS graduates
-- **active career placement (also referred to as "active placement" or "status"):** includes name, year, and job status; includes individuals who report taking time off from the job search or those who are actively searching (but have not accepted an offer yet); separate data sets for MESM & MEDS graduates
+- **initial career placement (also referred to as "placement" or "initial placement"):** includes details about first *job position* taken upon completion of a Bren graduate degree program; only includes data for individuals who reported accepting a job offer, but not those who are still searching for a job, are taking time off before searching for a job, or are pursing an additional advanced degree; MEDS & MESM alumni are represented in separate data sets
+- **active career placement (also referred to as "active placement" or "status"):** includes name, year, and job status; includes individuals who report taking time off from the job search, those who are actively searching (but have not accepted an offer yet), and those who are pursing an advanced degree, and those who accepted a job; MEDS & MESM alumni are represented in separate data sets
 
 # B. Dashboard values / viz
 
@@ -72,12 +72,28 @@ Alumni who report having accepted a US-based job in the Career Exit Survey may a
 
 Alumni who report having accepted an international job in the Career Exit Survey may also indicate the country where their employer is located (see the `work_location_country` variable). These country responses are grouped, counted, and listed in the International Placement table.
 
-### Geographic Comparison table
+### Geographic Comparison plot
 
 ***(uses `meds_placement` & `mesm_placement` data frames)***
 
 <img src="https://github.com/user-attachments/assets/3da31773-e5ad-4719-936f-1a715b2021b8" width="500">
 
 This plot shows counts of alumni who accepted US-based (domestic, within CA & out of state) or international-based positions, by year (see the `location` variable). 
+
+### Placement Status plot
+
+***(uses `meds_status` & `mesm_status` data frames)***
+
+### Job Source plot
+
+***(uses `meds_placement` & `mesm_placement` data frames)***
+
+### Salary plot
+
+***(uses `meds_placement` & `mesm_placement` data frames)***
+
+### Salary by Sector plot
+
+***(uses `meds_placement` & `mesm_placement` data frames)***
 
 ## ii. Demographics tab
