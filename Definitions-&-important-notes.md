@@ -15,7 +15,7 @@ There are **four** data sets (two for MEDS, two for MESM) that are generated fro
 
 ### Green career tab valueBox 
 
-***(uses `meds_status` & `mesm_status` data frames)***
+***(uses `meds_status` & `mesm_status` data frames; see `bren-student-data-exploter/r/employmentStatus_stat_valueBox.R`)***
 
 ![Screenshot 2025-05-16 at 10 13 35 AM](https://github.com/user-attachments/assets/35303e16-2197-40bd-85be-db37e322ee36)
 
@@ -27,7 +27,7 @@ Alumni who indicate they are “taking time off from the job search” are exclu
 
 ### Light blue career tab valueBox
 
-***(uses `meds_placement` & `mesm_placement` data frames)***
+***(uses `meds_placement` & `mesm_placement` data frames; see `bren-student-data-exploter/r/initPlacementSatisfaction_stat_valueBox.R`)***
  
 ![Screenshot 2025-05-16 at 10 13 47 AM](https://github.com/user-attachments/assets/f539f35d-cdb6-4fa3-82c6-a879da6492ed)
 
@@ -37,7 +37,7 @@ Alumni who report having accepted a job in the Career Exit Survey also may indic
 
 ### Dark blue career tab valueBox
 
-***(uses `meds_placement` & `mesm_placement` data frames)***
+***(uses `meds_placement` & `mesm_placement` data frames; see `bren-student-data-exploter/r/brenNet_stat_valueBox.R`)***
 
 ![Screenshot 2025-05-16 at 10 13 41 AM](https://github.com/user-attachments/assets/43219d85-02ca-4a18-b7f7-595d9cb4a36b)
 
@@ -49,7 +49,7 @@ Originally, only alumni who selected "Bren School Network" were included in this
 
 ### Initial Employers and Sectors + Job Titles tables
 
-***(uses `meds_placement` & `mesm_placement` data frames)***
+***(uses `meds_placement` & `mesm_placement` data frames; see `bren-student-data-exploter/r/initialEmployers_table.R` & `initialTitle_table.R`)***
 
 <img src="https://github.com/user-attachments/assets/22c99d2d-dfaa-4e41-aded-f641ac5cadc6" width="500">
 <img src="https://github.com/user-attachments/assets/db1d53d7-1d61-40b9-9ae5-3f47bc789411" width="500">
@@ -58,7 +58,7 @@ Alumni who report having accepted a job in the Career Exit Survey also may indic
 
 ### Domestic Placement map
 
-***(uses `meds_dom_placement_data` & `mesm_dom_placement_data` data frames)***
+***(uses `meds_dom_placement_data` & `mesm_dom_placement_data` data frames; see `bren-student-data-exploter/r/domesticPlacement_map.R`)***
 
 <img src="https://github.com/user-attachments/assets/7ac14a97-145d-40af-87b1-f7eb267009a8" width="500">
 
@@ -66,7 +66,7 @@ Alumni who report having accepted a US-based job in the Career Exit Survey may a
 
 ### International Placement table
 
-***(uses `meds_placement` & `mesm_placement` data frames)***
+***(uses `meds_placement` & `mesm_placement` data frames; see `bren-student-data-exploter/r/internationalPlacement_table.R`)***
 
 <img src="https://github.com/user-attachments/assets/872011a3-4376-4067-b388-5a88095ebc98" width="500">
 
@@ -74,26 +74,38 @@ Alumni who report having accepted an international job in the Career Exit Survey
 
 ### Geographic Comparison plot
 
-***(uses `meds_placement` & `mesm_placement` data frames)***
+***(uses `meds_placement` & `mesm_placement` data frames; see `bren-student-data-exploter/r/geographicComparison_table.R`)***
 
 <img src="https://github.com/user-attachments/assets/3da31773-e5ad-4719-936f-1a715b2021b8" width="500">
 
 This plot shows counts of alumni who accepted US-based (domestic, within CA & out of state) or international-based positions, by year (see the `location` variable). 
 
-### Placement Status plot
-
-***(uses `meds_status` & `mesm_status` data frames)***
-
-### Job Source plot
-
-***(uses `meds_placement` & `mesm_placement` data frames)***
-
 ### Salary plot
 
-***(uses `meds_placement` & `mesm_placement` data frames)***
+***(uses `meds_placement` & `mesm_placement` data frames; see `bren-student-data-explorer/r/salary_plot.R`)***
 
 ### Salary by Sector plot
 
-***(uses `meds_placement` & `mesm_placement` data frames)***
+***(uses `meds_placement` & `mesm_placement` data frames; see `bren-student-data-explorer/r/salaryBySector_plot.R`)***
+
+### Salary by Specialization plot
+
+***(uses `mesm_placement` data frame ONLY (no MEDS specializations); see `bren-student-data-explorer/r/salarySpecialization_plot.R`)***
+
+### Placement Status plot
+
+***(uses `meds_status` & `mesm_status` data frames; see `bren-student-data-explorer/r/placementStatus_plot.R`)***
+
+### Sector Trends plot
+
+***(uses `meds_placement` & `mesm_placement` data frames; see `bren-student-data-explorer/r/sectorTrends.R`)***
+
+### Sector Satisfaction plot
+
+***(uses `meds_placement` & `mesm_placement` data frames; see `bren-student-data-explorer/r/sectorSatisfaction.R`)***
+
+### Job Source plot
+
+***(uses `meds_placement` & `mesm_placement` data frames; see `bren-student-data-explorer/r/jobSource_plot.R`)***
 
 ## ii. Demographics tab
