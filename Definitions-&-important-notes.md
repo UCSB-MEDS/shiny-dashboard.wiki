@@ -9,6 +9,8 @@ There are **four** data sets (two for MEDS, two for MESM) that are generated fro
 - **initial career placement (also referred to as "placement" or "initial placement"):** includes details about first *job position* taken upon completion of a Bren graduate degree program; only includes data for individuals who reported accepting a job offer, but not those who are still searching for a job, are taking time off before searching for a job, or are pursing an additional advanced degree; MEDS & MESM alumni are represented in separate data sets
 - **active career placement (also referred to as "active placement" or "status"):** includes name, year, and job status; includes individuals who report taking time off from the job search, those who are actively searching (but have not accepted an offer yet), and those who are pursing an advanced degree, and those who accepted a job; MEDS & MESM alumni are represented in separate data sets
 
+Note: Career placement data is the result of the Career Service team's efforts to collect initial job placement data from the time students are in the MEDS program (first job placements typically occur ~spring quarter), through January the following year. Admissions and associated demographics data are pulled from UCSB's application data base. < MOVE THIS SOMEWHERE ELSE
+
 ## Admissions / Demographics data 
 
 All data represented in the **Demographics** tab are drawn from Bren application/admissions/enrollment data, which are provided by **UCSB Graduate Division**.
