@@ -13,6 +13,9 @@ There are **four** data sets (two for MEDS, two for MESM) that are generated fro
 
 All data represented in the **Demographics** tab are drawn from Bren application/admissions/enrollment data, which are provided by **UCSB Graduate Division**.
 
+- SIR = Statement of Intent to Register
+- "melt" = applicants who SIR yes and who reverse their decision, fail to register for classes / attend, drop out of their program after attending for some period of time
+
 # B. Dashboard values / viz
 
 ## i. Career Outcomes tab
