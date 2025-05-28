@@ -1,6 +1,6 @@
 *See [note](https://github.com/UCSB-MEDS/shiny-dashboard/wiki#data-update-schedule) on the ideal dashboard update schedule.*
 
-# Acquiring & saving raw data
+# Requesting & saving raw data
 
 Consult the following table for information on who to request raw data from, and where those raw data files should be stored within the Bren Dashboard Google Drive. You can expect to receive raw data to be in the form of an `.xlsx` or `.csv` file or Google Sheet. Sam Shanny-Csik (scsik@ucsb.edu) or Jamie Montgomery (jmontgomery@bren.ucsb.edu) can provide access to Drive, as needed:
 
@@ -10,4 +10,3 @@ Consult the following table for information on who to request raw data from, and
 | Kimberly Yom    | Admissions / Student Affairs | kyom@bren.ucsb.edu     | 1 per program cohort (MEDS / MESM), as necessary                | Add spreadsheet with student *melt* (those that SIR yes but end up not attending or dropping from the program) to [`admissions/raw-data`](https://drive.google.com/drive/u/0/folders/116nwRhFXo7DCjNjQMe2ICMnJXnF8SWOA)                               | `programAcronym YYYY Dropped Application IDs.csv` (e.g. `MESM 2026 Dropped Application IDs.csv`)                   |
 | Miya Scheble    | Career Services              | miya@bren.ucsb.edu     | 2 per program cohort (MEDS / MESM); 4 total                     | Add raw data to [`career/raw-data/`](https://drive.google.com/drive/u/0/folders/1IVix2exiOE81QjVA043qR-NCz3Q1hnoJ); create a new year folder (e.g. `2024/`) inside the `MESM/` and `MEDS/` subdirectories, and add raw data to the respective folders | (varies a bit year to year) `programAcronym YYYY_Active Placement....`, `programAcronym YYYY Initial Placement...` |
 
-*Note:* Career placement data is the result of the Career Service team's efforts to collect initial job placement data from the time students are in the MEDS program (first job placements typically occur ~spring quarter), through January the following year. Admissions and associated demographics data are pulled from UCSB's application data base.
