@@ -1,4 +1,18 @@
-Carefully review and follow this Standard Operating Procedure when making updates to the Bren Student Data Explorer. Contact Sam Shanny-Csik (scsik@ucsb.edu) with any questions.
+Carefully review and follow this Standard Operating Procedure when making updates to the Bren Student Data Explorer. Detailed instructions live in separate wiki pages and are are hyperlinked, below. Contact Sam Shanny-Csik (scsik@ucsb.edu) with any questions.
+
+1. **[Setup](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Setup)** (gain access to data & repositories, create branches)
+2. **[Get new (updated) data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Getting-new-(updated)-data)**
+3. **[Pre-process raw career placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Pre%E2%80%90process-raw-career-placement-data)**
+4. **[Pre-process raw admissions data]**
+5. **Copy processed data into the `shiny-dashboard` repo**
+6. **[Clean career placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-career-placement-data)**
+7. **[Clean admissions data]**
+8. **[Clean domestic job placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-domestic-job-placement-data)**
+9. **Update `global.R`**
+10. **Merge branch into `main`**
+11. **Test deployment**
+12. **Deploy the dashboard at https://shinyapps.bren.ucsb.edu/student-data-explorer/**
+
 
 # 1. Setup
 
@@ -46,9 +60,7 @@ Follow the steps outline in the [Clean domestic job placement data](https://gith
 
 Follow the steps outlined in the [Update the dashboard's career data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Update-the-dashboard's-career-data) wiki.
 
-# tbd. Update dashboard text elements
 
-# tbd
 
 - merge branches into `main`
 - contact Kat Le for deployment on Bren Servers
