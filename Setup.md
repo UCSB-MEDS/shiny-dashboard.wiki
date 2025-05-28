@@ -5,7 +5,6 @@ Complete the following and familiarize yourself with the shared Google Drive and
 ```
 .
 ├── data/
-|    └── static-data/                                         # includes data which should not change across dashboard updates
 |    └── career/                                              # includes raw and processed career outcomes data
 |           └── raw-data/                                     # raw data from career team (downloaded from Salesforce after career exit surveys are complete)
 |                   └── original-xlsx-files/                  # original raw data from career team
@@ -17,6 +16,7 @@ Complete the following and familiarize yourself with the shared Google Drive and
 |                          └── meds_placement_20XX_20XX.rds   # meds initial job placements across years
 |                          └── mesm_status_20XX_20XX.rds      # mesm active job placements (status) across years
 |                          └── meds_status_20XX_20XX.rds      # meds active job placements (status) across years
+|
 |    └── admissions/                                          # includes raw and processed application / admissions data
 |           └── raw-data/                                     # raw data from admissions team
 |                   └── application-exports/ 
@@ -24,7 +24,8 @@ Complete the following and familiarize yourself with the shared Google Drive and
 |                   └── dropped-applications/ 
 |                               └── MESM/MEDS Dropped Application IDs 20XX.csv # list of those who SIRed Yes, but did not end up attending, by year
 |           └── processed-data/                               # pre-processsed data (saved as .rds files); to be added to `shiny-dashboard/` repo
-|                   └── 20**/    # COME BACK TO THIS 
+|                   └── 20**/                                 # seperate directories for each year
+|                          └── apps_20**_20**.rds    
 ```
 
 2. **Get added as a collaborator to the [UCSB-MEDS](https://github.com/UCSB-MEDS) GitHub Organization and clone the following repos (Sam Shanny-Csik or Jamie Montgomery can add collaborators):**
