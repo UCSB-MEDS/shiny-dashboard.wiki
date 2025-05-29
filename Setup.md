@@ -1,4 +1,4 @@
-Complete the following and familiarize yourself with the shared Google Drive and GitHub repositories before jumping into any updates.
+Complete the following and familiarize yourself with the **shared Google Drive** and **GitHub repositories** before jumping into any updates.
 
 1. **Get access to the [Bren Dashboard](https://drive.google.com/drive/u/0/folders/0AEvUaJr6qqFLUk9PVA) Shared Google Drive (Sam Shanny-Csik (scsik@ucsb.edu) or Jamie Montgomery (jmontgomery@bren.ucsb.edu) can provide access).** This shared Google Drive primarily serves as a place to preserve dashboard data. Data contain sensitive personal information and should **never** be pushed to GitHub. Inside the shared drive, you'll find the following `data/` folder and contents:
 
