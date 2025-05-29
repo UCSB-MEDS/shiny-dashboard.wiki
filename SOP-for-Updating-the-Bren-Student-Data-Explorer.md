@@ -4,7 +4,7 @@ Carefully review and follow this Standard Operating Procedure when making update
 2. **[Requesting & saving new (updated) raw data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Requesting-&-saving-new-(updated)-raw-data)**
 3. **[Pre-process raw career placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Pre%E2%80%90process-raw-career-placement-data)**
 4. **[Pre-process raw admissions data]**
-5. **Copy processed data into the `shiny-dashboard` repo**
+5. **Copy processed data into the `shiny-dashboard` repo** (add to `raw-data/` folder in root directory)
 6. **[Clean career placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-career-placement-data)**
 7. **[Clean admissions data]**
 8. **[Clean domestic job placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-domestic-job-placement-data)**
