@@ -19,17 +19,6 @@ Carefully review and follow this Standard Operating Procedure when making update
 
 ---
 
-## 5b. Clean admissions data 
-
-*coming soon*
-
-- update file name `apps <- readRDS(here::here("raw-data", "apps_2017_2024.rds"))`
-- add new section for assigning `admission_year`
-- update `curr_year`
-
-## 5c. Clean domestic job placement data
-
-Follow the steps outline in the [Clean domestic job placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-domestic-job-placement-data) wiki.
 
 # tbd. Update the dashboard's career data
 
