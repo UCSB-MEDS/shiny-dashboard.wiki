@@ -1,10 +1,10 @@
 Carefully review and follow this Standard Operating Procedure when making updates to the Bren Student Data Explorer. Detailed instructions live in separate wiki pages and are are hyperlinked, below. Contact Sam Shanny-Csik (scsik@ucsb.edu) with any questions.
 
-1. **[Setup](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Setup)** (gain access to data & repositories, create branches)
-2. **[Requesting & saving new (updated) raw data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Requesting-&-saving-new-(updated)-raw-data)**
-3. **[Pre-process raw career placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Pre%E2%80%90process-raw-career-placement-data)**
-4. **[Pre-process raw admissions data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Pre%E2%80%90process-raw-admissions-data)**
-4. **Copy processed data into the `shiny-dashboard` repo** (add to `raw-data/` folder in root directory)
+1. **[Setup](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Setup)** *(gain access to data & repositories, create branches)*
+2. **[Request & save new (updated) raw data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Request-&-save-new-(updated)-raw-data)** *(occurs in [Bren Dashboard Google Drive](https://drive.google.com/drive/u/0/folders/0AEvUaJr6qqFLUk9PVA))*
+3. **[Pre-process raw career placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Pre%E2%80%90process-raw-career-placement-data)** *(occurs in the [`career-data` repo](https://github.com/UCSB-MEDS/career-data))*
+4. **[Pre-process raw admissions data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Pre%E2%80%90process-raw-admissions-data)** *(occurs in the [`admissions-data` repo](https://github.com/UCSB-MEDS/admissions-data))*
+4. **[Copy pre-processed data into the dashboard repository](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Copy-pre%E2%80%90processed-data-into-the-dashboard-repository)** *(occurs in the [`shiny-dashboard` repository](https://github.com/UCSB-MEDS/shiny-dashboard))*
 5. **[Clean career placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-career-placement-data)**
 6. **Get geometries data**
 7. **[Clean domestic job placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-domestic-job-placement-data)**
