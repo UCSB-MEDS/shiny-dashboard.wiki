@@ -3,16 +3,16 @@ Carefully review and follow this Standard Operating Procedure when making update
 1. **[Setup](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Setup)** (gain access to data & repositories, create branches)
 2. **[Requesting & saving new (updated) raw data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Requesting-&-saving-new-(updated)-raw-data)**
 3. **[Pre-process raw career placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Pre%E2%80%90process-raw-career-placement-data)**
-4. **Get geometries data**
-5. **[Pre-process raw admissions data]**
-6. **Copy processed data into the `shiny-dashboard` repo** (add to `raw-data/` folder in root directory)
-7. **[Clean career placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-career-placement-data)**
-8. **[Clean admissions data]**
-9. **[Clean domestic job placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-domestic-job-placement-data)**
-10. **Update `global.R`**
-11. **Merge branch into `main`**
-12. **Test deployment**
-13. **Deploy the dashboard at https://shinyapps.bren.ucsb.edu/student-data-explorer/**
+4. **[Pre-process raw admissions data]**
+4. **Copy processed data into the `shiny-dashboard` repo** (add to `raw-data/` folder in root directory)
+5. **[Clean career placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-career-placement-data)**
+6. **Get geometries data**
+7. **[Clean domestic job placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-domestic-job-placement-data)**
+8. **[Clean admissions data]** 
+9. **Update `global.R`**
+10. **Merge branch into `main`**
+11. **Test deployment**
+12. **Deploy the dashboard at https://shinyapps.bren.ucsb.edu/student-data-explorer/**
 
 
 
