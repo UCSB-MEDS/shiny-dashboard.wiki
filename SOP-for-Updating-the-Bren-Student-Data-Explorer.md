@@ -14,35 +14,9 @@ Carefully review and follow this Standard Operating Procedure when making update
 12. **Deploy the dashboard at https://shinyapps.bren.ucsb.edu/student-data-explorer/**
 
 
-# 1. Setup
 
-Follow the steps outlined in the [Setup](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Setup) wiki.
 
-# 2. Get new raw data
-
-Follow the steps outlined in the [Getting new (updated) data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Getting-new-(updated)-data) wiki.
-
-# 3. Pre-process raw data
-
-## 3a. Pre-process raw career placement data
-
-Follow the steps outlined in the [Pre-process raw career placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Pre%E2%80%90process-raw-career-placement-data) wiki.
-
-## 3b. Pre-process raw admissions data
-
-*coming soon*
-
-- use `admissions-data` repo
-
-# 4. Copy pre-processed data to [shiny-dashboard](https://github.com/UCSB-MEDS/shiny-dashboard) repo
-
-*coming soon*
-
-# 5. Clean data
-
-## 5a. Clean career data
-
-Clean career placement data following the steps outlined in the [Clean career placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-career-placement-data) wiki.
+---
 
 ## 5b. Clean admissions data 
 
