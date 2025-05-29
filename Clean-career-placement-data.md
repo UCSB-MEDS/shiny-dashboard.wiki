@@ -1,3 +1,7 @@
+- update `curr_year` to match the most recent year for which we have career placement data
+- add `data/` folder to `bren-student-data-explorer/`
+
+
 Raw (pre-processed) career placement data still need to be cleaned. Some examples include:
 
 - ensure all initial job placement location names are consistent (e.g. USA vs US vs United States)
