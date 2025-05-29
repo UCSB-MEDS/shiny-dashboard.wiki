@@ -6,7 +6,7 @@ MEDS and MESM career placement data (both initial placement and active placement
 - fix incorrectly spelled employer names 
 - etc.
 
-This requires careful data exploration and cleaning pipeline modifications. It's important to take your time and explore all variables for inconsistencies. Follow the generalized steps below to get started:
+This requires careful data exploration and cleaning pipeline modifications. It's important to take your time and explore all variables for inconsistencies. Follow the generalized steps below:
 
 - [ ] 1. Locate the two career placement cleaning scripts inside the [`shiny-dashboard/data-cleaning/` directory](https://github.com/UCSB-MEDS/shiny-dashboard/tree/main/data-cleaning):
 - `meds-placement-cleaning.qmd` (for cleaning `meds_placement_YYYY_YYYY.rds`)
