@@ -6,7 +6,7 @@ Carefully review and follow this Standard Operating Procedure when making update
 4. **[Pre-process raw admissions data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Pre%E2%80%90process-raw-admissions-data)** *(occurs in the [`admissions-data` repo](https://github.com/UCSB-MEDS/admissions-data))*
 4. **[Copy pre-processed data into the dashboard repository](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Copy-pre%E2%80%90processed-data-into-the-dashboard-repository)** *(occurs in the [`shiny-dashboard` repository](https://github.com/UCSB-MEDS/shiny-dashboard))*
 5. **[Clean career placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-career-placement-data)** *(occurs in the [`shiny-dashboard` repository](https://github.com/UCSB-MEDS/shiny-dashboard))*
-6. **Get geometries data** *(occurs in the [`shiny-dashboard` repository](https://github.com/UCSB-MEDS/shiny-dashboard))*
+6. **[Get geometries](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Get-geometries)** *(occurs in the [`shiny-dashboard` repository](https://github.com/UCSB-MEDS/shiny-dashboard))*
 7. **[Clean domestic job placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-domestic-job-placement-data)** *(occurs in the [`shiny-dashboard` repository](https://github.com/UCSB-MEDS/shiny-dashboard))*
 8. **[Clean admissions data]** *(occurs in the [`shiny-dashboard` repository](https://github.com/UCSB-MEDS/shiny-dashboard))*
 9. **Update `global.R`** *(occurs in the [`shiny-dashboard` repository](https://github.com/UCSB-MEDS/shiny-dashboard))*
