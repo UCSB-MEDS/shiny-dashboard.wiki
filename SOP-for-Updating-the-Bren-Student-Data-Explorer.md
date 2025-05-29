@@ -1,7 +1,7 @@
 Carefully review and follow this Standard Operating Procedure when making updates to the Bren Student Data Explorer. Detailed instructions live in separate wiki pages and are are hyperlinked, below. Contact Sam Shanny-Csik (scsik@ucsb.edu) with any questions.
 
 1. **[Setup](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Setup)** (gain access to data & repositories, create branches)
-2. **[Get new (updated) data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Getting-new-(updated)-data)**
+2. **[Requesting & saving new (updated) raw data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Requesting-&-saving-new-(updated)-raw-data)**
 3. **[Pre-process raw career placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Pre%E2%80%90process-raw-career-placement-data)**
 4. **[Pre-process raw admissions data]**
 5. **Copy processed data into the `shiny-dashboard` repo**
