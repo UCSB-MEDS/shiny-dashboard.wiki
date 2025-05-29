@@ -8,7 +8,7 @@ Carefully review and follow this Standard Operating Procedure when making update
 5. **[Clean career placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-career-placement-data)** *(occurs in the [`shiny-dashboard` repository](https://github.com/UCSB-MEDS/shiny-dashboard))*
 6. **[Get geometries](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Get-geometries)** *(occurs in the [`shiny-dashboard` repository](https://github.com/UCSB-MEDS/shiny-dashboard))*
 7. **[Clean domestic job placement data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-domestic-job-placement-data)** *(occurs in the [`shiny-dashboard` repository](https://github.com/UCSB-MEDS/shiny-dashboard))*
-8. **[Clean admissions data]** *(occurs in the [`shiny-dashboard` repository](https://github.com/UCSB-MEDS/shiny-dashboard))*
+8. **[Clean admissions data](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Clean-admissions-data)** *(occurs in the [`shiny-dashboard` repository](https://github.com/UCSB-MEDS/shiny-dashboard))*
 9. **Update `global.R`** *(occurs in the [`shiny-dashboard` repository](https://github.com/UCSB-MEDS/shiny-dashboard))*
 10. **Merge branch into `main`** *(occurs in the [`shiny-dashboard` repository](https://github.com/UCSB-MEDS/shiny-dashboard))*
 11. **Test deployment**
