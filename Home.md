@@ -42,6 +42,6 @@ This dashboard was originally developed by MEDS 2022 Alum & Bren R Shiny Develop
 - [Kimberly Yom](https://bren.ucsb.edu/people/kimberly-yom) (Bren Admissions and Student Affairs Coordinator)
 - [Kat Le](https://bren.ucsb.edu/people/kat-le) (Technical Applications Manager)
 
-Past contributors include: 
+Past contributors: 
 
 - [Kristi Birney](https://bren.ucsb.edu/people/kristi-birney) (Bren Career Team, now at Rincon Consultants)
