@@ -137,9 +137,9 @@ Alumni who report having accepted a position in the Career Exit Survey may also 
 
 ## xiv. Job Source plot
 
-Alumni who report having accepted a position in the Career Exit Survey may also indicate how they found their job (e.g. through the Bren School Network, Company website, etc.; see the `job_source` variable). These reported job sources are grouped, counted, and included in a bar plot, where the lenght of the bars represents the percentage of alumni who found their jobs through each type of job source.
-
 Code to produce this plot can be found in the `jobSource_plot.R` script and uses the `meds_placement` & `mesm_placement` data frames.
+
+Alumni who report having accepted a position in the Career Exit Survey may also indicate how they found their job (e.g. through the Bren School Network, Company website, etc.; see the `job_source` variable). These reported job sources are grouped, counted, and included in a bar plot, where the lenght of the bars represents the percentage of alumni who found their jobs through each type of job source.
 
 <img src="https://github.com/user-attachments/assets/0276c8c4-5737-4972-aa6e-05ae3b063bd5" width="400">
 
