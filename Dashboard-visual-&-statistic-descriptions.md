@@ -20,22 +20,31 @@ Radio buttons appear throughout the **Demographics** tab, allowing users to sele
 
 Code to produce this widget can be found in the `employmentStatus_stat_valueBox.R` script and uses the `meds_status` & `mesm_status` data frames.
 
+<img src="" width="200">
+
 ## ii. Light blue career tab valueBox
 
 Code to produce this widget can be found in the `initPlacementSatisfaction_stat_valueBox.R` script and uses the `meds_placement` & `mesm_placement` data frames.
+
+<img src="" width="200">
 
 ## iii. Dark blue career tab valueBox
 
 Code to produce this widget can be found in the `brenNet_stat_valueBox.R` script and uses the `meds_placement` & `mesm_placement` data frames.
 
+<img src="" width="200">
+
 ## iv. Initial Employers and Sectors + Job Titles tables
 
 Code to produce this widget can be found in the `initalEmployers_table.R` script and uses the `meds_placement` & `mesm_placement` data frames.
+
+<img src="" width="200">
 
 ## v. Domestic Placement map
 
 Code to produce this widget can be found in the `domesticPlacement_map.R` script and uses the `meds_placement` & `mesm_placement` data frames.
 
+<img src="" width="200">
 ## vi. International Placement table
 
 Code to produce this widget can be found in the `internationalPlacement_table.R` script and uses the `meds_placement` & `mesm_placement` data frames.
