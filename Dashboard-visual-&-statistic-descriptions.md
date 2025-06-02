@@ -24,7 +24,7 @@ Alumni may report their post-graduation status (see `member_status variable`; e.
 Placement Rate (%) = (Number of graduates placed in a job) / (Total number of active job seekers who completed the survey)
 ```
 
-Code to produce this widget can be found in the `employmentStatus_stat_valueBox.R` script and uses the `meds_status` & `mesm_status` data frames.
+Code to produce this value box can be found in the `employmentStatus_stat_valueBox.R` script and uses the `meds_status` & `mesm_status` data frames.
 
 <img src="https://github.com/user-attachments/assets/03867e8a-459d-4121-9ad5-c708cc5c46a6" width="200">
 
@@ -36,7 +36,7 @@ Alumni who report having accepted a job in the Career Exit Survey also may indic
 Satisfaction Rate (%) = (Number of placed graduates who select being "satisfied" or "very satisfied" with their initial job placement) / (Total number of placed graduates)
 ```
 
-Code to produce this widget can be found in the `initPlacementSatisfaction_stat_valueBox.R` script and uses the `meds_placement` & `mesm_placement` data frames.
+Code to produce this value box can be found in the `initPlacementSatisfaction_stat_valueBox.R` script and uses the `meds_placement` & `mesm_placement` data frames.
 
 <img src="https://github.com/user-attachments/assets/29e1c205-ee24-440c-9927-82741961e166" width="200">
 
@@ -50,7 +50,7 @@ Job Source (%) = (Number of placed graduates who selected either "Bren School Ne
 
 Originally, only alumni who selected "Bren School Network" were included in this calculation. However, we believe this approach underrepresents the impact of the Bren Career Team’s services. While "Bren School Network" often refers to placements via Bren Connect or other school-sponsored events, the Career Team also plays a key role in preparing students to effectively network and build meaningful professional relationships. Including "Personal/Professional Contacts" better reflects the broader value of the training and support provided by the Career Team.
 
-Code to produce this widget can be found in the `brenNet_stat_valueBox.R` script and uses the `meds_placement` & `mesm_placement` data frames.
+Code to produce this value box can be found in the `brenNet_stat_valueBox.R` script and uses the `meds_placement` & `mesm_placement` data frames.
 
 <img src="https://github.com/user-attachments/assets/9dc4c804-76a1-4328-93c4-65b856e5ae86" width="400">
 
@@ -58,7 +58,7 @@ Code to produce this widget can be found in the `brenNet_stat_valueBox.R` script
 
 Alumni who report having accepted a job in the Career Exit Survey also may indicate the employer's name (see `employer_account_name` variable) and sector (see `employer_sector` variable). These are grouped by employer, counted, and listed in the Initial Employers and Sectors table. Graduates also report their position title (see `job_title` variable), which are separately grouped by title, counted, and represented in the Job Titles table. Job titles are separated from employers to protect alumni confidentiality.
 
-Code to produce this widget can be found in the `initalEmployers_table.R` & `initialTitle_table.R` scripts and use the `meds_placement` & `mesm_placement` data frames.
+Code to produce these tables can be found in the `initalEmployers_table.R` & `initialTitle_table.R` scripts and use the `meds_placement` & `mesm_placement` data frames.
 
 <img src="https://github.com/user-attachments/assets/028b3126-ed87-4759-a667-28f83d65d9a3" width="400">
 <img src="https://github.com/user-attachments/assets/bb32f882-c492-4552-9b1f-fa2b0c783fa5" width="400">
@@ -67,7 +67,7 @@ Code to produce this widget can be found in the `initalEmployers_table.R` & `ini
 
 Alumni who report having accepted a US-based job in the Career Exit Survey may also indicate the U.S. state where their employer is located (see the `work_location_state` variable). These state responses are grouped, counted, and visualized on a map. States with more working alumni are shown in darker green. Users can hover over a state to see a tooltip displaying the state name and the number of alumni employed there.
 
-Code to produce this widget can be found in the `domesticPlacement_map.R` script and uses the `meds_placement` & `mesm_placement` data frames.
+Code to produce this map can be found in the `domesticPlacement_map.R` script and uses the `meds_placement` & `mesm_placement` data frames.
 
 <img src="https://github.com/user-attachments/assets/4371919a-a3b5-4a3c-861e-dc7ffcceef69" width="400">
 
@@ -75,7 +75,7 @@ Code to produce this widget can be found in the `domesticPlacement_map.R` script
 
 Alumni who report having accepted an internationally-based job in the Career Exit Survey may also indicate the U.S. state where their employer is located (see the `work_location_country` variable). These country (and employer name) responses are grouped, counted, and included in a table.
 
-Code to produce this widget can be found in the `internationalPlacement_table.R` script and uses the `meds_placement` & `mesm_placement` data frames.
+Code to produce this table can be found in the `internationalPlacement_table.R` script and uses the `meds_placement` & `mesm_placement` data frames.
 
 <img src="https://github.com/user-attachments/assets/c7bd6fdd-034c-411b-9b91-77dbeabc4cc2" width="400">
 
@@ -83,9 +83,51 @@ Code to produce this widget can be found in the `internationalPlacement_table.R`
 
 Work locations are grouped into the following three categories (during the pre-dashboard data cleaning stage): Domestic (California), Domestic (Out of State), & International. These generalized locations are grouped, counted, and visualized as a bar plot, where the length of the bars represents the percentage of alumni who work in each location.
 
-Code to produce this widget can be found in the `geographicComparison_plot.R` script and uses the `meds_placement` & `mesm_placement` data frames.
+Code to produce this plot can be found in the `geographicComparison_plot.R` script and uses the `meds_placement` & `mesm_placement` data frames.
 
 <img src="https://github.com/user-attachments/assets/f1ddb5d2-ba1b-42df-88c8-7d3ec221c41f" width="400">
+
+## viii. Salary plot
+
+Code to produce this plot can be found in the `salary_plot.R` script and uses the `meds_placement` & `mesm_placement` data frames.
+
+<img src="https://github.com/user-attachments/assets/53f884ad-83bd-4fff-87ce-772a2078c845" width="400">
+
+## ix. Salary by Sector plot
+
+Code to produce this plot can be found in the `salarySector_plot.R` script and uses the `meds_placement` & `mesm_placement` data frames.
+
+<img src="https://github.com/user-attachments/assets/ce845b41-6ff6-4dca-8b28-bfe02bfb1681" width="400">
+
+## x. Salary by Specialization plot (MESM only)
+
+Code to produce this plot can be found in the `salarySpecialization_plot.R` script and uses the `meds_placement` & `mesm_placement` data frames.
+
+<img src="https://github.com/user-attachments/assets/386acdd8-4bc1-4425-9687-62d11dc4cab3" width="400">
+
+## xi. Placement Status plot
+
+Code to produce this plot can be found in the `placementStatus_plot.R` script and uses the `meds_placement` & `mesm_placement` data frames.
+
+<img src="https://github.com/user-attachments/assets/818502d8-42c0-4b1a-a7c7-eb59da67dcd3" width="400">
+
+## xii. Sector Trends plot
+
+Code to produce this plot can be found in the `sectorTrends_plot.R` script and uses the `meds_placement` & `mesm_placement` data frames.
+
+<img src="https://github.com/user-attachments/assets/d996c90c-9ae5-4e87-9f55-f70a041b02ba" width="400">
+
+## xiii. Sector Satisfaction plot
+
+Code to produce this plot can be found in the `sectorSatisfaction_plot.R` script and uses the `meds_placement` & `mesm_placement` data frames.
+
+<img src="https://github.com/user-attachments/assets/5c11c18f-27c8-43b9-8d54-3418c24c7e86" width="400">
+
+## ix. Job Source plot
+
+Code to produce this plot can be found in the `jobSource_plot.R` script and uses the `meds_placement` & `mesm_placement` data frames.
+
+<img src="https://github.com/user-attachments/assets/0276c8c4-5737-4972-aa6e-05ae3b063bd5" width="400">
 
 # C. Text
 
@@ -114,69 +156,3 @@ Short descriptive text that is rendered on the **Demographics** page, and provid
 A caption for the global heat map, which visualizes which US states and international countries students come from to attend Bren. Code to produce this text can be found in the `student_origin_text.R` script.
 
 <img src="https://github.com/user-attachments/assets/35589dc7-2a9e-4318-8ef0-21880100df4e" width="400">
-
----
-
-
-### Initial Employers and Sectors + Job Titles tables
-
-***(uses `meds_placement` & `mesm_placement` data frames; see `bren-student-data-exploter/r/initialEmployers_table.R` & `initialTitle_table.R`)***
-
-<img src="https://github.com/user-attachments/assets/22c99d2d-dfaa-4e41-aded-f641ac5cadc6" width="500">
-<img src="https://github.com/user-attachments/assets/db1d53d7-1d61-40b9-9ae5-3f47bc789411" width="500">
-
-Alumni who report having accepted a job in the Career Exit Survey also may indicate the employer's name (see `employer_account_name` variable) and sector (see `employer_sector` variable). These are grouped by employer, counted, and listed in the Initial Employers and Sectors table. Graduates also report their position title (see `job_title` variable), which are separately grouped by title, counted, and represented in the Job Titles table. Job titles are separated from employers to protect alumni confidentiality. 
-
-### Domestic Placement map
-
-***(uses `meds_dom_placement_data` & `mesm_dom_placement_data` data frames; see `bren-student-data-exploter/r/domesticPlacement_map.R`)***
-
-<img src="https://github.com/user-attachments/assets/7ac14a97-145d-40af-87b1-f7eb267009a8" width="500">
-
-Alumni who report having accepted a US-based job in the Career Exit Survey may also indicate the U.S. state where their employer is located (see the `work_location_state` variable in the `*_placement` data frames). These state responses are grouped, counted, and visualized on a map. States with more working alumni are shown in darker green. Users can hover over a state to see a tooltip displaying the state name and the number of alumni employed there.
-
-### International Placement table
-
-***(uses `meds_placement` & `mesm_placement` data frames; see `bren-student-data-exploter/r/internationalPlacement_table.R`)***
-
-<img src="https://github.com/user-attachments/assets/872011a3-4376-4067-b388-5a88095ebc98" width="500">
-
-Alumni who report having accepted an international job in the Career Exit Survey may also indicate the country where their employer is located (see the `work_location_country` variable). These country responses are grouped, counted, and listed in the International Placement table.
-
-### Geographic Comparison plot
-
-***(uses `meds_placement` & `mesm_placement` data frames; see `bren-student-data-exploter/r/geographicComparison_table.R`)***
-
-<img src="https://github.com/user-attachments/assets/3da31773-e5ad-4719-936f-1a715b2021b8" width="500">
-
-This plot shows counts of alumni who accepted US-based (domestic, within CA & out of state) or international-based positions, by year (see the `location` variable). 
-
-### Salary plot
-
-***(uses `meds_placement` & `mesm_placement` data frames; see `bren-student-data-explorer/r/salary_plot.R`)***
-
-### Salary by Sector plot
-
-***(uses `meds_placement` & `mesm_placement` data frames; see `bren-student-data-explorer/r/salaryBySector_plot.R`)***
-
-### Salary by Specialization plot
-
-***(uses `mesm_placement` data frame ONLY (no MEDS specializations); see `bren-student-data-explorer/r/salarySpecialization_plot.R`)***
-
-### Placement Status plot
-
-***(uses `meds_status` & `mesm_status` data frames; see `bren-student-data-explorer/r/placementStatus_plot.R`)***
-
-### Sector Trends plot
-
-***(uses `meds_placement` & `mesm_placement` data frames; see `bren-student-data-explorer/r/sectorTrends.R`)***
-
-### Sector Satisfaction plot
-
-***(uses `meds_placement` & `mesm_placement` data frames; see `bren-student-data-explorer/r/sectorSatisfaction.R`)***
-
-### Job Source plot
-
-***(uses `meds_placement` & `mesm_placement` data frames; see `bren-student-data-explorer/r/jobSource_plot.R`)***
-
-## ii. Demographics tab
