@@ -123,11 +123,59 @@ Code to produce this plot can be found in the `sectorSatisfaction_plot.R` script
 
 <img src="https://github.com/user-attachments/assets/5c11c18f-27c8-43b9-8d54-3418c24c7e86" width="400">
 
-## ix. Job Source plot
+## xiv. Job Source plot
 
 Code to produce this plot can be found in the `jobSource_plot.R` script and uses the `meds_placement` & `mesm_placement` data frames.
 
 <img src="https://github.com/user-attachments/assets/0276c8c4-5737-4972-aa6e-05ae3b063bd5" width="400">
+
+## xv. Program Size value box
+
+<img src="https://github.com/user-attachments/assets/1a0205a9-f867-4765-b638-9dc40ef73a8c" width="400">
+
+## xvi. Diversity Demographics plot
+
+<img src="https://github.com/user-attachments/assets/9e0f6d6c-dd23-42dc-b199-4f7f2ef0c794" width="400">
+
+## xvii. Admissions plot
+
+<img src="https://github.com/user-attachments/assets/c9c3a634-28d3-4015-8713-dd9d3e49fbab" width="400">
+
+## xviii. Sex plot
+
+<img src="https://github.com/user-attachments/assets/124acf67-f67e-4409-8c16-688090a15302" width="400">
+
+## xix. Age plot
+
+<img src="https://github.com/user-attachments/assets/c0df4f97-367b-4e27-a5d1-0720d02d4fc3" width="400">
+
+## xx. Residency plot
+
+<img src="https://github.com/user-attachments/assets/28215480-61ad-4a5b-b948-f2e6fdbef312" width="400">
+
+## xxi. International Universities table
+
+<img src="https://github.com/user-attachments/assets/6167b853-eb02-4aed-a227-feee107d42b5" width="400">
+
+## xxii. Where are students coming from? map
+
+<img src="https://github.com/user-attachments/assets/6d5ef963-0e1d-40d4-8788-696a6857580b" width="400">
+
+## xxiii. URM Trends plot
+
+<img src="https://github.com/user-attachments/assets/b7f6e0aa-bd12-4bd6-9b24-00b81fb0b4ce" width="500">
+
+## xxiv. Race / Category Trends (IPEDS) plot
+
+<img src="https://github.com/user-attachments/assets/82d01db9-d100-4558-82c2-a6156edbe0e0" width="500">
+
+## xxv. Race / Category (IPEDS plot)
+
+<img src="https://github.com/user-attachments/assets/c4bcca87-b165-4468-9c06-c6594e8fdaeb" width="400">
+
+## xxvi. IPEDS Backgrounds and Distribution of Selected Race / Category plot
+
+<img src="https://github.com/user-attachments/assets/e7bb5aac-7c99-4e67-802e-382c85dc276f" width="400">
 
 # C. Text
 
