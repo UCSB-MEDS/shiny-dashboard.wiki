@@ -131,9 +131,13 @@ Code to produce this plot can be found in the `sectorTrends_plot.R` script and u
 
 Code to produce this plot can be found in the `sectorSatisfaction_plot.R` script and uses the `meds_placement` & `mesm_placement` data frames.
 
+Alumni who report having accepted a position in the Career Exit Survey may also indicate their job placement satisfaction (see `placement_satisfaction` variable). These satisfaction levels are grouped, counted, and included in a bar plot, where the length of the bars represents the percentage of alumni who express being "Very Satisfied," "Satisfied," "Somewhat Satisfied," or "Unsatisfied" with their position.
+
 <img src="https://github.com/user-attachments/assets/5c11c18f-27c8-43b9-8d54-3418c24c7e86" width="400">
 
 ## xiv. Job Source plot
+
+Alumni who report having accepted a position in the Career Exit Survey may also indicate how they found their job (e.g. through the Bren School Network, Company website, etc.). These reported job sources are grouped, counted, and included in a bar plot, where the lenght of the bars represents the percentage of alumni who found their jobs through each type of job source.
 
 Code to produce this plot can be found in the `jobSource_plot.R` script and uses the `meds_placement` & `mesm_placement` data frames.
 
