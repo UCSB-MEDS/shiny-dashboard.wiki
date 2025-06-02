@@ -16,8 +16,8 @@ The [Bren Student Data Explorer](https://shinyapps.bren.ucsb.edu/student-data-ex
 
 The visualizations and statistics presented are generated using data from the following sources:
 
-- Bren admissions data from UCSB Graduate Division (five most recent years)
 - Bren Career Team (three most recent years)
+- Bren admissions data from UCSB Graduate Division (five most recent years)
 
 <img width="800" src="https://github.com/user-attachments/assets/69c0fc2e-9275-4ea6-9bf0-12f5ead5055a" />
 
