@@ -18,40 +18,74 @@ Radio buttons appear throughout the **Demographics** tab, allowing users to sele
 
 ## i. Green career tab valueBox
 
+Alumni may report their post-graduation status (see `member_status variable`; e.g. secured a position, actively searching, or taking time off) in the Career Exit Survey. For the purposes of calculating the placement rate, only graduates who were actively seeking employment are included (i.e. alumni who indicate they are “taking time off from the job search” are excluded from the total number of survey respondents). The placement percentage is calculated as follows:
+
+```
+Placement Rate (%) = (Number of graduates placed in a job) / (Total number of active job seekers who completed the survey)
+```
+
 Code to produce this widget can be found in the `employmentStatus_stat_valueBox.R` script and uses the `meds_status` & `mesm_status` data frames.
 
-<img src="" width="200">
+<img src="https://github.com/user-attachments/assets/03867e8a-459d-4121-9ad5-c708cc5c46a6" width="200">
 
 ## ii. Light blue career tab valueBox
 
+Alumni who report having accepted a job in the Career Exit Survey also may indicate job satisfaction (see `placement_satisfaction` variable). The satisfaction percentage is calculated as follows:
+
+```
+Satisfaction Rate (%) = (Number of placed graduates who select being "satisfied" or "very satisfied" with their initial job placement) / (Total number of placed graduates)
+```
+
 Code to produce this widget can be found in the `initPlacementSatisfaction_stat_valueBox.R` script and uses the `meds_placement` & `mesm_placement` data frames.
 
-<img src="" width="200">
+<img src="https://github.com/user-attachments/assets/29e1c205-ee24-440c-9927-82741961e166" width="200">
 
 ## iii. Dark blue career tab valueBox
 
+Alumni who report having accepted a job in the Career Exit Survey also may indicate how they found that position (see the `job_source` variable). The job source percentage is calculated as:
+
+```
+Job Source (%) = (Number of placed graduates who selected either "Bren School Network" or "Personal/Professional Contacts") / (Total number of placed graduates)
+```
+
+Originally, only alumni who selected "Bren School Network" were included in this calculation. However, we believe this approach underrepresents the impact of the Bren Career Team’s services. While "Bren School Network" often refers to placements via Bren Connect or other school-sponsored events, the Career Team also plays a key role in preparing students to effectively network and build meaningful professional relationships. Including "Personal/Professional Contacts" better reflects the broader value of the training and support provided by the Career Team.
+
 Code to produce this widget can be found in the `brenNet_stat_valueBox.R` script and uses the `meds_placement` & `mesm_placement` data frames.
 
-<img src="" width="200">
+<img src="https://github.com/user-attachments/assets/9dc4c804-76a1-4328-93c4-65b856e5ae86" width="400">
 
 ## iv. Initial Employers and Sectors + Job Titles tables
 
-Code to produce this widget can be found in the `initalEmployers_table.R` script and uses the `meds_placement` & `mesm_placement` data frames.
+Alumni who report having accepted a job in the Career Exit Survey also may indicate the employer's name (see `employer_account_name` variable) and sector (see `employer_sector` variable). These are grouped by employer, counted, and listed in the Initial Employers and Sectors table. Graduates also report their position title (see `job_title` variable), which are separately grouped by title, counted, and represented in the Job Titles table. Job titles are separated from employers to protect alumni confidentiality.
 
-<img src="" width="200">
+Code to produce this widget can be found in the `initalEmployers_table.R` & `initialTitle_table.R` scripts and use the `meds_placement` & `mesm_placement` data frames.
+
+<img src="https://github.com/user-attachments/assets/028b3126-ed87-4759-a667-28f83d65d9a3" width="400">
+<img src="https://github.com/user-attachments/assets/bb32f882-c492-4552-9b1f-fa2b0c783fa5" width="400">
 
 ## v. Domestic Placement map
 
+Alumni who report having accepted a US-based job in the Career Exit Survey may also indicate the U.S. state where their employer is located (see the `work_location_state` variable). These state responses are grouped, counted, and visualized on a map. States with more working alumni are shown in darker green. Users can hover over a state to see a tooltip displaying the state name and the number of alumni employed there.
+
 Code to produce this widget can be found in the `domesticPlacement_map.R` script and uses the `meds_placement` & `mesm_placement` data frames.
 
-<img src="" width="200">
+<img src="https://github.com/user-attachments/assets/4371919a-a3b5-4a3c-861e-dc7ffcceef69" width="400">
+
 ## vi. International Placement table
+
+Alumni who report having accepted an internationally-based job in the Career Exit Survey may also indicate the U.S. state where their employer is located (see the `work_location_country` variable). These country (and employer name) responses are grouped, counted, and included in a table.
 
 Code to produce this widget can be found in the `internationalPlacement_table.R` script and uses the `meds_placement` & `mesm_placement` data frames.
 
+<img src="https://github.com/user-attachments/assets/c7bd6fdd-034c-411b-9b91-77dbeabc4cc2" width="400">
+
 ## vii. Geographic Comparison plot
 
+Work locations are grouped into the following three categories (during the pre-dashboard data cleaning stage): Domestic (California), Domestic (Out of State), & International. These generalized locations are grouped, counted, and visualized as a bar plot, where the length of the bars represents the percentage of alumni who work in each location.
+
 Code to produce this widget can be found in the `geographicComparison_plot.R` script and uses the `meds_placement` & `mesm_placement` data frames.
+
+<img src="https://github.com/user-attachments/assets/f1ddb5d2-ba1b-42df-88c8-7d3ec221c41f" width="400">
 
 # C. Text
 
@@ -83,41 +117,6 @@ A caption for the global heat map, which visualizes which US states and internat
 
 ---
 
-## i. Career Outcomes tab
-
-### Green career tab valueBox 
-
-***(uses `meds_status` & `mesm_status` data frames; see `bren-student-data-exploter/r/employmentStatus_stat_valueBox.R`)***
-
-![Screenshot 2025-05-16 at 10 13 35 AM](https://github.com/user-attachments/assets/35303e16-2197-40bd-85be-db37e322ee36)
-
-Alumni may report their post-graduation status (see `member_status` variable; e.g. secured a position, actively searching, or taking time off) in the Career Exit Survey. For the purposes of calculating the placement rate, only graduates who were actively seeking employment are included. The placement percentage is calculated as follows:
-
-`Placement Rate (%) = (Number of graduates placed in a job) / (Total number of active job seekers who completed the survey)`
-
-Alumni who indicate they are “taking time off from the job search” are excluded from the total number of survey respondents used in this calculation.
-
-### Light blue career tab valueBox
-
-***(uses `meds_placement` & `mesm_placement` data frames; see `bren-student-data-exploter/r/initPlacementSatisfaction_stat_valueBox.R`)***
- 
-![Screenshot 2025-05-16 at 10 13 47 AM](https://github.com/user-attachments/assets/f539f35d-cdb6-4fa3-82c6-a879da6492ed)
-
-Alumni who report having accepted a job in the Career Exit Survey also may indicate job satisfaction (see `placement_satisfaction` variable). The satisfaction percentage is calculated as follows:
-
-`Satisfaction Rate (%) = (Number of placed graduates who select being "satisfied" or "very satisfied" with their initial job placement) / (Total number of placed graduates)`
-
-### Dark blue career tab valueBox
-
-***(uses `meds_placement` & `mesm_placement` data frames; see `bren-student-data-exploter/r/brenNet_stat_valueBox.R`)***
-
-![Screenshot 2025-05-16 at 10 13 41 AM](https://github.com/user-attachments/assets/43219d85-02ca-4a18-b7f7-595d9cb4a36b)
-
-Alumni who report having accepted a job in the Career Exit Survey also may indicate how they found that position (see the `job_source` variable). The job source percentage is calculated as:
-
-**Job Source (%) = (Number of placed graduates who selected either "Bren School Network" or "Personal/Professional Contacts") / (Total number of placed graduates)**
-
-Originally, only alumni who selected "Bren School Network" were included in this calculation. However, we believe this approach underrepresents the impact of the Bren Career Team’s services. While "Bren School Network" often refers to placements via Bren Connect or other school-sponsored events, the Career Team also plays a key role in preparing students to effectively network and build meaningful professional relationships. Including "Personal/Professional Contacts" better reflects the broader value of the training and support provided by the Career Team.
 
 ### Initial Employers and Sectors + Job Titles tables
 
