@@ -81,7 +81,7 @@ Code to produce this table can be found in the `internationalPlacement_table.R` 
 
 ## vii. Geographic Comparison plot
 
-Work locations are grouped into the following three categories (during the pre-dashboard data cleaning stage): Domestic (California), Domestic (Out of State), & International. These generalized locations are grouped, counted, and visualized as a bar plot, where the length of the bars represents the percentage of alumni who work in each location.
+State- and country-specific work locations are grouped into the following three categories (during the pre-dashboard data cleaning stage): Domestic (California), Domestic (Out of State), & International. These generalized locations are grouped, counted, and visualized as a bar plot, where the length of the bars represents the percentage of alumni who work in each location.
 
 Code to produce this plot can be found in the `geographicComparison_plot.R` script and uses the `meds_placement` & `mesm_placement` data frames.
 
@@ -89,17 +89,23 @@ Code to produce this plot can be found in the `geographicComparison_plot.R` scri
 
 ## viii. Salary plot
 
+Alumni who report having accepted a **full-time career position** may also include their salary (though this is not required). We use a dumbbell char to display salaries by graduating class for all alumni in full-time career positions, who also report their salary. The max (dark blue circle), min (light blue circle), and median (cross) salaries for each graduating class are highlighted, along with individual salaries appearing as small gray dots.
+
 Code to produce this plot can be found in the `salary_plot.R` script and uses the `meds_placement` & `mesm_placement` data frames.
 
 <img src="https://github.com/user-attachments/assets/53f884ad-83bd-4fff-87ce-772a2078c845" width="400">
 
 ## ix. Salary by Sector plot
 
+Alumni who report having accepted a **full-time career position** may also include their salary (though this is not required). We use a dumbbell chart to display salaries by sector for all alumni in full-time career positions, who also report their salary. The max (dark blue circle), min (light blue circle), and median (cross) salaries for each graduating class are highlighted, along with individual salaries appearing as small gray dots.
+
 Code to produce this plot can be found in the `salarySector_plot.R` script and uses the `meds_placement` & `mesm_placement` data frames.
 
 <img src="https://github.com/user-attachments/assets/ce845b41-6ff6-4dca-8b28-bfe02bfb1681" width="400">
 
 ## x. Salary by Specialization plot (MESM only)
+
+MESM alumni who report having accepted a **full-time career position** may also include their salary (though this is not required). We use a dumbbell chart to display salaries by MESM specialization for all alumni in full-time career positions, who also report their salary. The max (dark blue circle), min (light blue circle), and median (cross) salaries for each graduating class are highlighted, along with individual salaries appearing as small gray dots. **Note:** specializations only exist for the MESM program.
 
 Code to produce this plot can be found in the `salarySpecialization_plot.R` script and uses the `meds_placement` & `mesm_placement` data frames.
 
@@ -112,6 +118,8 @@ Code to produce this plot can be found in the `placementStatus_plot.R` script an
 <img src="https://github.com/user-attachments/assets/818502d8-42c0-4b1a-a7c7-eb59da67dcd3" width="400">
 
 ## xii. Sector Trends plot
+
+TBD
 
 Code to produce this plot can be found in the `sectorTrends_plot.R` script and uses the `meds_placement` & `mesm_placement` data frames.
 
