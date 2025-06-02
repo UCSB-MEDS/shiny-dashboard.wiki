@@ -4,7 +4,7 @@ Here, you will find important documentation and detailed instructions for updati
 
 1. Read through the contents of this home page for some brief, initial context and learning about important contacts
 2. Review the [Data set descriptions & definitions](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Data-set-descriptions-&-definitions)
-3. Review / work your way through the [Standard Operating Procedure (SOP)](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/SOP-for-Updating-the-Bren-Student-Data-Explorer) wiki (it may be helpful to return / refer back to the definitions pages throughout)
+3. Review / work your way through the [Standard Operating Procedure (SOP)](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/SOP-for-Updating-the-Bren-Student-Data-Explorer) wiki and reference the [Dashboard data viz & statistics descriptions](https://github.com/UCSB-MEDS/shiny-dashboard/wiki/Dashboard-viz-&-statistic-descriptions) wiki (which describes all dashboard elements, data frames / variables used to construct them, etc), as needed.
 
 # What is the Bren Student Data Explorer?
 
