@@ -24,15 +24,25 @@ Code to produce this widget can be found in the `employmentStatus_stat_valueBox.
 
 Code to produce this widget can be found in the `initPlacementSatisfaction_stat_valueBox.R` script and uses the `meds_placement` & `mesm_placement` data frames.
 
-## iii.
+## iii. Dark blue career tab valueBox
 
-## iv. 
+Code to produce this widget can be found in the `brenNet_stat_valueBox.R` script and uses the `meds_placement` & `mesm_placement` data frames.
 
-## v.
+## iv. Initial Employers and Sectors + Job Titles tables
 
-## vi.
+Code to produce this widget can be found in the `initalEmployers_table.R` script and uses the `meds_placement` & `mesm_placement` data frames.
 
-## vii.
+## v. Domestic Placement map
+
+Code to produce this widget can be found in the `domesticPlacement_map.R` script and uses the `meds_placement` & `mesm_placement` data frames.
+
+## vi. International Placement table
+
+Code to produce this widget can be found in the `internationalPlacement_table.R` script and uses the `meds_placement` & `mesm_placement` data frames.
+
+## vii. Geographic Comparison plot
+
+Code to produce this widget can be found in the `geographicComparison_plot.R` script and uses the `meds_placement` & `mesm_placement` data frames.
 
 # C. Text
 
