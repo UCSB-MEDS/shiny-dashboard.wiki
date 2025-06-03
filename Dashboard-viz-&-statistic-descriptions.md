@@ -163,11 +163,15 @@ This bar plot displays a variety of demographics metrics, where the length of th
 
 Code to produce this plot can be found in the `admissions_plot.R` script and uses the `admissions` data frame.
 
+This overlaid bar plot displays the total number of applicants (tan), admitted students (light blue), and enrolled students (dark blue) across years and by program.
+
 <img src="https://github.com/user-attachments/assets/c9c3a634-28d3-4015-8713-dd9d3e49fbab" width="400">
 
 ## xviii. Sex plot
 
 Code to produce this plot can be found in the `sex_plot.R` script and uses the `sex_stats_time` data frame.
+
+This bar plot displays the distribution of sex identities of enrolled students across years and by program. The height of the bars represent the percentage of enrolled students who identify with each sex category.
 
 <img src="https://github.com/user-attachments/assets/124acf67-f67e-4409-8c16-688090a15302" width="400">
 
@@ -175,11 +179,15 @@ Code to produce this plot can be found in the `sex_plot.R` script and uses the `
 
 Code to produce this plot can be found in the `age_plot.R` script and uses the `age_program_groups` & `tot_5yr` data frames.
 
+This bar lot displays the (starting) ages of enrolled students by program. The height of the bars represent the percentage of enrolled students who fall within each binned age bracket. Data age aggregated across years.
+
 <img src="https://github.com/user-attachments/assets/c0df4f97-367b-4e27-a5d1-0720d02d4fc3" width="400">
 
 ## xx. Residency plot
 
 Code to produce this plot can be found in the `residency_plot.R` script and uses the `residency_stats` data frame.
+
+This bar plot displays residency of enrolled students across years and by program. The height of the bars represent the percentage of enrolled students.
 
 <img src="https://github.com/user-attachments/assets/28215480-61ad-4a5b-b948-f2e6fdbef312" width="400">
 
@@ -187,11 +195,17 @@ Code to produce this plot can be found in the `residency_plot.R` script and uses
 
 Code to produce this plot can be found in the `internationalUniversities_table.R` script and uses the `intl_unis` data frame.
 
+This table lists the number of individuals who attended Bren from various international universities. It includes country and university name. 
+
+Important: University names appear to have been collected through free-response entries, resulting in many inconsistent and messy variations. I (Sam) chose not to standardize these entries during each update because of the amount of time it would take. As a result, the number of alumni listed for a given university may be inaccurate, as some entries from the same institution may be recorded under different spellings.
+
 <img src="https://github.com/user-attachments/assets/6167b853-eb02-4aed-a227-feee107d42b5" width="400">
 
 ## xxii. Where are students coming from? map
 
 Code to produce this plot can be found in the `origins_map.R` script and uses the `ug_geoms` data frame.
+
+This heat map displays origin locations (US states & countries) of Bren studnets. Users can hover over a state or country to see a tooltip displaying the location name and the number of students. 
 
 <img src="https://github.com/user-attachments/assets/6d5ef963-0e1d-40d4-8788-696a6857580b" width="400">
 
@@ -199,11 +213,15 @@ Code to produce this plot can be found in the `origins_map.R` script and uses th
 
 Code to produce this plot can be found in the `urmTrends_plot.R` script and uses the `enrolled` & `total_students_yr` or `program_size` data frames (wrangling occurs inside server function and differs when a user choses to view by All Programs or for an individual program).
 
+This bar plot displays the percentage of students who identify as a URM (Underrepresented Minority) across years and by program.
+
 <img src="https://github.com/user-attachments/assets/b7f6e0aa-bd12-4bd6-9b24-00b81fb0b4ce" width="500">
 
 ## xxiv. Race / Category Trends (IPEDS) plot
 
 Code to produce this plot can be found in the `ipedsTrends_plot.R` script and uses the `ipeds` & `tot_5yr` data frames.
+
+This bar plot displays the percentage of students who identify as each of the IPEDS race / ethnicity categories across years and by program.
 
 <img src="https://github.com/user-attachments/assets/82d01db9-d100-4558-82c2-a6156edbe0e0" width="500">
 
@@ -211,11 +229,15 @@ Code to produce this plot can be found in the `ipedsTrends_plot.R` script and us
 
 Code to produce this plot can be found in the `ipedsCategories_plot.R` script and uses the `ipeds` & `tot_5yr` data frames.
 
+This bar plot displays the percentage of students who identify as each of the IPEDS race / ethnicity categories, by program. Data are aggregated across years. Users may click on any of the bars on this plot to reveal the background distribution of the selected racial category.
+
 <img src="https://github.com/user-attachments/assets/c4bcca87-b165-4468-9c06-c6594e8fdaeb" width="400">
 
 ## xxvi. IPEDS Backgrounds and Distribution of Selected Race / Category plot
 
 Code to produce this plot can be found in the `ipedsBackgrounds_plot.R` script and uses the `ipeds` & `tot_5yr` data frames (+ information from user clicks on the IPEDS categories plot).
+
+In addition to selecting a racial category / ethnic identity, applicants may also list any number of specific racial background identities. This bar plot shows the percentage of enrolled students who selected each unique combination of background identities. 
 
 <img src="https://github.com/user-attachments/assets/e7bb5aac-7c99-4e67-802e-382c85dc276f" width="400">
 
