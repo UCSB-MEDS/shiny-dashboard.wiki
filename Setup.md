@@ -1,9 +1,12 @@
 Complete the following and familiarize yourself with the **shared Google Drive** and **GitHub repositories** before jumping into any updates.
 
-1. **Get access to the [Bren Dashboard](https://drive.google.com/drive/u/0/folders/0AEvUaJr6qqFLUk9PVA) Shared Google Drive (Sam Shanny-Csik (scsik@ucsb.edu) or Jamie Montgomery (jmontgomery@bren.ucsb.edu) can provide access).** This shared Google Drive primarily serves as a place to preserve dashboard data. Data contain sensitive personal information and should **never** be pushed to GitHub. Inside the shared drive, you'll find the following `data/` folder and contents:
+1. **Get access to the [Bren Dashboard](https://drive.google.com/drive/u/0/folders/0AEvUaJr6qqFLUk9PVA) Shared Google Drive (Sam Shanny-Csik (scsik@ucsb.edu) or Jamie Montgomery (jmontgomery@bren.ucsb.edu) can provide access).** This shared Google Drive primarily serves as a place to preserve dashboard data (raw & processed) and the `google-analytics.html` file, which is used to embed Google Analytics tracking code to monitor and analyze how users interact with the app. Data contain sensitive personal information and should **never** be pushed to GitHub. Similarly, we have chosen not to push `google-analytics.html` to GitHub. Preserving these files here on Google Drive allow all collaborators to access / download the files necessary for testing the app locally and deploying it. Inside the shared drive, you'll find the following file structure and contents:
 
 ```
 .
+├── google analytics/
+|    └── google-analytics.html                                # embeds Google Analytics tracking code
+|    
 ├── data/
 |    └── career/                                              # includes raw and processed career outcomes data
 |           └── raw-data/                                     # raw data from career team (downloaded from Salesforce after career exit surveys are complete)
