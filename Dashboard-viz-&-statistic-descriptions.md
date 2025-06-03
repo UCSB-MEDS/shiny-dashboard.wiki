@@ -197,7 +197,7 @@ Code to produce this plot can be found in the `internationalUniversities_table.R
 
 This table lists the number of individuals who attended Bren from various international universities. It includes country and university name. 
 
-Important: University names appear to have been collected through free-response entries, resulting in many inconsistent and messy variations. I (Sam) chose not to standardize these entries during each update because of the amount of time it would take. As a result, the number of alumni listed for a given university may be inaccurate, as some entries from the same institution may be recorded under different spellings.
+**Important:** University names appear to have been collected through free-response entries, resulting in many inconsistent and messy variations. I (Sam) chose not to standardize these entries during each update because of the amount of time it would take. As a result, the number of alumni listed for a given university may be inaccurate, as some entries from the same institution may be recorded under different spellings.
 
 <img src="https://github.com/user-attachments/assets/6167b853-eb02-4aed-a227-feee107d42b5" width="400">
 
