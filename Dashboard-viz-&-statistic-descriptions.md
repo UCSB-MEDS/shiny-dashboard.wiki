@@ -161,41 +161,61 @@ This bar plot displays a variety of demographics metrics, where the length of th
 
 ## xvii. Admissions plot
 
+Code to produce this plot can be found in the `admissions_plot.R` script and uses the `admissions` data frame.
+
 <img src="https://github.com/user-attachments/assets/c9c3a634-28d3-4015-8713-dd9d3e49fbab" width="400">
 
 ## xviii. Sex plot
+
+Code to produce this plot can be found in the `sex_plot.R` script and uses the `sex_stats_time` data frame.
 
 <img src="https://github.com/user-attachments/assets/124acf67-f67e-4409-8c16-688090a15302" width="400">
 
 ## xix. Age plot
 
+Code to produce this plot can be found in the `age_plot.R` script and uses the `age_program_groups` & `tot_5yr` data frames.
+
 <img src="https://github.com/user-attachments/assets/c0df4f97-367b-4e27-a5d1-0720d02d4fc3" width="400">
 
 ## xx. Residency plot
+
+Code to produce this plot can be found in the `residency_plot.R` script and uses the `residency_stats` data frame.
 
 <img src="https://github.com/user-attachments/assets/28215480-61ad-4a5b-b948-f2e6fdbef312" width="400">
 
 ## xxi. International Universities table
 
+Code to produce this plot can be found in the `internationalUniversities_table.R` script and uses the `intl_unis` data frame.
+
 <img src="https://github.com/user-attachments/assets/6167b853-eb02-4aed-a227-feee107d42b5" width="400">
 
 ## xxii. Where are students coming from? map
+
+Code to produce this plot can be found in the `origins_map.R` script and uses the `ug_geoms` data frame.
 
 <img src="https://github.com/user-attachments/assets/6d5ef963-0e1d-40d4-8788-696a6857580b" width="400">
 
 ## xxiii. URM Trends plot
 
+Code to produce this plot can be found in the `urmTrends_plot.R` script and uses the `enrolled` & `total_students_yr` or `program_size` data frames (wrangling occurs inside server function and differs when a user choses to view by All Programs or for an individual program).
+
 <img src="https://github.com/user-attachments/assets/b7f6e0aa-bd12-4bd6-9b24-00b81fb0b4ce" width="500">
 
 ## xxiv. Race / Category Trends (IPEDS) plot
+
+Code to produce this plot can be found in the `ipedsTrends_plot.R` script and uses the `ipeds` & `tot_5yr` data frames.
 
 <img src="https://github.com/user-attachments/assets/82d01db9-d100-4558-82c2-a6156edbe0e0" width="500">
 
 ## xxv. Race / Category (IPEDS plot)
 
+Code to produce this plot can be found in the `ipedsCategories_plot.R` script and uses the `ipeds` & `tot_5yr` data frames.
+
 <img src="https://github.com/user-attachments/assets/c4bcca87-b165-4468-9c06-c6594e8fdaeb" width="400">
 
 ## xxvi. IPEDS Backgrounds and Distribution of Selected Race / Category plot
+
+Code to produce this plot can be found in the `ipedsBackgrounds_plot.R` script and uses the `ipeds` & `tot_5yr` data frames (+ information from user clicks on the IPEDS categories plot).
 
 <img src="https://github.com/user-attachments/assets/e7bb5aac-7c99-4e67-802e-382c85dc276f" width="400">
 
