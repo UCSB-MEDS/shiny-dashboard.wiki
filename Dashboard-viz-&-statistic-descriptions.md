@@ -6,13 +6,13 @@ All dashboard elements are constructed as functions, which live in their own ind
 
 Radio buttons appear throughout the **Career Outcomes** tab, allowing users to select All Years or a single specific year of career outcomes data to visualize. Code to produce this widget can be found in the `year_radioButtons.R` script.
 
-<img src="https://github.com/user-attachments/assets/b3e3dae3-3ae7-4d82-af10-c78fb8ad98cc" width="200">
+<img src="https://github.com/user-attachments/assets/b3e3dae3-3ae7-4d82-af10-c78fb8ad98cc" width="300">
 
 ## ii. program radio buttons
 
 Radio buttons appear throughout the **Demographics** tab, allowing users to select which Bren program to visualize data for. Code to produce this widget can be found in the `program_radioButtons.R` script.
 
-<img src="https://github.com/user-attachments/assets/01c41f8b-5f2c-47a3-8b8d-bb7662b4814f" width="200">
+<img src="https://github.com/user-attachments/assets/01c41f8b-5f2c-47a3-8b8d-bb7662b4814f" width="300">
 
 # B. Outputs
 
@@ -145,9 +145,17 @@ Alumni who report having accepted a position in the Career Exit Survey may also 
 
 ## xv. Program Size value box
 
+Code to produce these value boxes can be found in the `programSize_valueBox.R` script and uses the `program_size` data frame, which is created in `global.R`.
+
+MEDS, MESM & PhD program sizes for the most recent incoming cohorts. Program sizes represent the total enrolled students for each program, after student melt. If new application / demographics data are added in spring, these values may change in fall after all student melt data is available.
+
 <img src="https://github.com/user-attachments/assets/1a0205a9-f867-4765-b638-9dc40ef73a8c" width="400">
 
 ## xvi. Diversity Demographics plot
+
+Code to produce this plot can be found in the `diversityDemographics.R` script and uses the `diversity_stats` data frame.
+
+This bar plot displays a variety of demographics metrics, where the length of the bars represent the percentage of students (aggregated over five years) who identify with each category. 
 
 <img src="https://github.com/user-attachments/assets/9e0f6d6c-dd23-42dc-b199-4f7f2ef0c794" width="400">
 
