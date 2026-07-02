@@ -35,7 +35,7 @@ Updates to the Bren Student Data Explorer have historically (2022 - 2024) occurr
 This dashboard was originally developed by MEDS 2022 Alum & Bren R Shiny Developer Fellow, [Halina Do-Linh](https://github.com/hdolinh/). The following staff have played important roles in advising and supporting the continued development of the dashboard:
 
 - [Jamie Montgomery](https://bren.ucsb.edu/people/jamie-montgomery) (MEDS Program Coordinator)
-- **[Sam Shanny-Csik](https://github.com/samanthacsik) (Data Training Coordinator & Lecturer) -- primary maintainer and point person for this dashboard**
+- **[Sam Shanny-Csik](https://github.com/samanthacsik) (Data Science Programs Manager) -- primary maintainer and point person for this dashboard**
 - [Miya Scheble](https://bren.ucsb.edu/people/miya-scheble) (MEDS Career Development Program Manager)
 - [Amanda Asquith-Caya](https://bren.ucsb.edu/people/amanda-asquith-caya) (Director of Career Advancement and Program Services)
 - [Kristine Duarte](https://bren.ucsb.edu/people/kristine-duarte) (Director of Admissions and Student Affairs)
