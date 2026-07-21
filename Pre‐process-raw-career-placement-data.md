@@ -53,4 +53,4 @@ data <- data |>
 ```
 
 - [ ] 6. Return to `process-career-data.qmd` and run section 3 to process all MESM and MEDS status (active placement) data
-- [ ] 7. Run section 4 to write processed data to `.rds` files *(NOTE: you may need to create a `processed-data/` folder in your project's root directory first)*. It's helpful to **save with file names that include the range of years** (e.g. `meds_placement_2021_2024.rds`).
+- [ ] 7. Run section 4 to write processed data to `.rds` files *(NOTE: you may need to create a `data/` folder in your project's root directory first)*. It's helpful to **save with file names that include the range of years** (e.g. `meds_placement_2021_2024.rds`).
